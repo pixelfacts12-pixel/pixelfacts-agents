@@ -479,7 +479,7 @@
  ],
  "ev_lus": 104,
  "veille": {
-  "derniere": 1795845788.734204,
+  "derniere": 1795925568.3976867,
   "essais": 0
  },
  "propositions": {
@@ -517,6 +517,36 @@
    "type": "roblox",
    "url": "https://www.roblox.com/games/106267220422944",
    "note": "Tycoon familial : acheter des PC, accueillir des clients, agrandir, avec thème et noms originaux, sans copier les assets."
+  },
+  "veille-20261129-1": {
+   "type": "video",
+   "url": "https://www.ggrecon.com/articles/roblox-daily-players-fall-q3-2026/",
+   "note": "Courbe animée et compteurs, ton neutre et factuel, sans image du jeu ni logo. Terminer sur une question ouverte (que va faire Roblox ?). Public : jeunes joueurs curieux."
+  },
+  "veille-20261129-2": {
+   "type": "video",
+   "url": "https://www.gosugamers.net/entertainment/news/79447-over-70-000-games-on-roblox-are-developed-using-ai-including-80-of-its-top-games",
+   "note": "Angle « les jeux que tu aimes sont faits avec l'IA », ton enthousiaste, barres animées. Éviter de dénigrer, ne citer que les chiffres de la source. Aucune capture de jeu."
+  },
+  "veille-20261129-3": {
+   "type": "video",
+   "url": "https://www.neoteo.com/en/gta-vi-set-separate-all-time-preorder-records-on-playstation-store-and-microsoft-store",
+   "note": "Dire clairement que les 9,69 M sont une estimation Sensor Tower et pas un chiffre officiel. Compteurs animés, ton « record », mention « animation non officielle, non affiliée à Rockstar », aucun visuel ni logo."
+  },
+  "veille-20261129-4": {
+   "type": "video",
+   "url": "https://kotaku.com/undiscovered-star-wars-secret-finally-found-dev-who-hid-it-its-been-a-long-3-and-a-half-years-2000752375",
+   "note": "Angle enquête et humour : Pixel cherche un secret caché, avec un compteur « 3 ans et demi ». Rester sobre sur le résultat (une grenouille géante qui avale une lune, source unique pour ce détail). Aucune image du jeu ni de Star Wars."
+  },
+  "veille-20261129-5": {
+   "type": "roblox",
+   "url": "https://www.roblox.com/games/128749725449995",
+   "note": "Simulateur avec ton familial : tir à distance sur cible sans violence, animaux gentils, 3 zones, 5 arcs à débloquer, parties courtes. Thème et noms originaux (autre animal ou autre projectile), sans copier les assets."
+  },
+  "veille-20261129-6": {
+   "type": "roblox",
+   "url": "https://www.roblox.com/games/101277003916102",
+   "note": "Version familiale : mannequins en tissu, événements naturels et ressorts, trampolines, pas d'armes ni de sang. Une seule carte, 5 événements, argent pour débloquer de nouveaux événements. Noms et assets originaux."
   }
  },
  "agents": {
