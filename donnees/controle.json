@@ -1,6 +1,7 @@
 {
- "date": "2026-11-29T09:50:34.437364+00:00",
+ "date": "2026-11-29T12:50:36.560657+00:00",
  "problemes": [
+  "Buffer : publication youtube en erreur (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
   "Buffer : publication youtube en erreur (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
   "Buffer : publication youtube en erreur (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
   "Buffer : publication youtube en erreur (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)",
@@ -16,6 +17,6 @@
  "a_relancer": [],
  "signales": {
   "Buffer : publication youtube en erreur (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)": 1795890653.1656423,
-  "Buffer : plus aucune vidéo programmée sur instagram (valide des vidéos dans Discord)": 1795868412.8639114
+  "Buffer : plus aucune vidéo programmée sur instagram (valide des vidéos dans Discord)": 1795956636.560652
  }
 }
