@@ -475,9 +475,49 @@
    "essais": 0,
    "reprises": 0,
    "remarques": []
+  },
+  {
+   "id": "veille-20261129-1",
+   "url": "https://www.ggrecon.com/articles/roblox-top-games-didnt-exist-before-october/",
+   "note": "Ton neutre et rapide, barres animées par période de création (2014-2019 → oct-nov 2026), aucune image de jeu ; ne pas redire les chiffres Hyper Realistic Ragdoll déjà traités.",
+   "status": "a_faire",
+   "recu": 1795948839.5221977,
+   "essais": 0,
+   "reprises": 0,
+   "remarques": []
+  },
+  {
+   "id": "veille-20261129-2",
+   "url": "https://www.ggrecon.com/articles/roblox-daily-players-fall-q3-2026/",
+   "note": "Angle « la plateforme change », ton calme et factuel, courbe/compteurs animés ; ne pas parler de polémiques, rester sur les chiffres de l'article.",
+   "status": "a_faire",
+   "recu": 1795948839.5222015,
+   "essais": 0,
+   "reprises": 0,
+   "remarques": []
+  },
+  {
+   "id": "veille-20261129-3",
+   "url": "https://gamingbolt.com/steam-hits-new-milestone-of-over-43-million-concurrent-users",
+   "note": "Compteur qui monte de 40 M à 43,5 M avec frise 2025 → 2026, ton enthousiaste, aucun logo ni capture de jeu ; ne pas reprendre les remarques sur le prix de la Steam Machine.",
+   "status": "a_faire",
+   "recu": 1795948839.522203,
+   "essais": 0,
+   "reprises": 0,
+   "remarques": []
+  },
+  {
+   "id": "veille-20261129-4",
+   "url": "https://www.keengamer.com/articles/news/the-borderlands-game-series-eclipses-100-million-units-sold/",
+   "note": "Mini-histoire de franchise, compteur jusqu'à 100 M, aucune image ni logo du jeu, pas de violence ; ne citer que les faits de l'article (100 M, 4 jeux principaux).",
+   "status": "a_faire",
+   "recu": 1795948839.5222037,
+   "essais": 0,
+   "reprises": 0,
+   "remarques": []
   }
  ],
- "ev_lus": 104,
+ "ev_lus": 110,
  "veille": {
   "derniere": 1795925741.9355826,
   "essais": 0
@@ -517,36 +557,6 @@
    "type": "roblox",
    "url": "https://www.roblox.com/games/106267220422944",
    "note": "Tycoon familial : acheter des PC, accueillir des clients, agrandir, avec thème et noms originaux, sans copier les assets."
-  },
-  "veille-20261129-1": {
-   "type": "video",
-   "url": "https://www.ggrecon.com/articles/roblox-top-games-didnt-exist-before-october/",
-   "note": "Ton neutre et rapide, barres animées par période de création (2014-2019 → oct-nov 2026), aucune image de jeu ; ne pas redire les chiffres Hyper Realistic Ragdoll déjà traités."
-  },
-  "veille-20261129-2": {
-   "type": "video",
-   "url": "https://www.ggrecon.com/articles/roblox-daily-players-fall-q3-2026/",
-   "note": "Angle « la plateforme change », ton calme et factuel, courbe/compteurs animés ; ne pas parler de polémiques, rester sur les chiffres de l'article."
-  },
-  "veille-20261129-3": {
-   "type": "video",
-   "url": "https://gamingbolt.com/steam-hits-new-milestone-of-over-43-million-concurrent-users",
-   "note": "Compteur qui monte de 40 M à 43,5 M avec frise 2025 → 2026, ton enthousiaste, aucun logo ni capture de jeu ; ne pas reprendre les remarques sur le prix de la Steam Machine."
-  },
-  "veille-20261129-4": {
-   "type": "video",
-   "url": "https://www.keengamer.com/articles/news/the-borderlands-game-series-eclipses-100-million-units-sold/",
-   "note": "Mini-histoire de franchise, compteur jusqu'à 100 M, aucune image ni logo du jeu, pas de violence ; ne citer que les faits de l'article (100 M, 4 jeux principaux)."
-  },
-  "veille-20261129-5": {
-   "type": "roblox",
-   "url": "https://www.roblox.com/games/81268852194868",
-   "note": "Simulateur simple : choisir un véhicule, rouler dans des obstacles de décor, gagner de l'argent selon l'impact, débloquer de meilleurs véhicules ; ton fun, sans blessure ni sang, aucun asset copié."
-  },
-  "veille-20261129-6": {
-   "type": "roblox",
-   "url": "https://www.roblox.com/games/129516203408961",
-   "note": "Tycoon simple : servir des clients, gagner de l'argent, agrandir et améliorer le salon, engager des employés ; ton familial et coloré, thème et noms originaux, aucun asset copié."
   }
  },
  "agents": {
