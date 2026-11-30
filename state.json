@@ -515,9 +515,49 @@
    "essais": 0,
    "reprises": 0,
    "remarques": []
+  },
+  {
+   "id": "veille-20261130-1",
+   "url": "https://www.ggrecon.com/articles/brookhaven-more-players-than-gta-5-steam-record/",
+   "note": "Angle David contre Goliath en deux barres animées, ton neutre ; préciser que la comparaison n'est pas parfaite (Steam seul contre toutes plateformes Roblox) ; aucune image de jeu ni logo.",
+   "status": "a_faire",
+   "recu": 1796058036.1109762,
+   "essais": 0,
+   "reprises": 0,
+   "remarques": []
+  },
+  {
+   "id": "veille-20261130-2",
+   "url": "https://www.ggrecon.com/articles/gta-6-420-million-hours-watched/",
+   "note": "Angle compteurs et records, pas de scène du jeu ni logo Rockstar, mention « animation non officielle » ; ne pas refaire la vidéo sur l'attente de GTA 6, parler uniquement de l'audience.",
+   "status": "a_faire",
+   "recu": 1796058036.11098,
+   "essais": 0,
+   "reprises": 0,
+   "remarques": []
+  },
+  {
+   "id": "veille-20261130-3",
+   "url": "https://www.ggrecon.com/articles/roblox-top-games-still-halloween-thanksgiving/",
+   "note": "Ton léger et amusé, calendrier animé Halloween → Thanksgiving → Noël, aucun élément effrayant (citrouilles stylisées seulement), sans image de jeu.",
+   "status": "a_faire",
+   "recu": 1796058036.110982,
+   "essais": 0,
+   "reprises": 0,
+   "remarques": []
+  },
+  {
+   "id": "veille-20261130-4",
+   "url": "https://www.ggrecon.com/articles/roblox-most-liked-games-like-ratio/",
+   "note": "Angle classement animé façon podium (top 5 des taux de like), ton enthousiaste, public jeunes joueurs Roblox ; ne pas répéter la proposition de jeu déjà faite sur ce titre.",
+   "status": "a_faire",
+   "recu": 1796058036.110983,
+   "essais": 0,
+   "reprises": 0,
+   "remarques": []
   }
  ],
- "ev_lus": 110,
+ "ev_lus": 116,
  "veille": {
   "derniere": 1796005369.51152,
   "essais": 0
@@ -557,36 +597,6 @@
    "type": "roblox",
    "url": "https://www.roblox.com/games/106267220422944",
    "note": "Tycoon familial : acheter des PC, accueillir des clients, agrandir, avec thème et noms originaux, sans copier les assets."
-  },
-  "veille-20261130-1": {
-   "type": "video",
-   "url": "https://www.ggrecon.com/articles/brookhaven-more-players-than-gta-5-steam-record/",
-   "note": "Angle David contre Goliath en deux barres animées, ton neutre ; préciser que la comparaison n'est pas parfaite (Steam seul contre toutes plateformes Roblox) ; aucune image de jeu ni logo."
-  },
-  "veille-20261130-2": {
-   "type": "video",
-   "url": "https://www.ggrecon.com/articles/gta-6-420-million-hours-watched/",
-   "note": "Angle compteurs et records, pas de scène du jeu ni logo Rockstar, mention « animation non officielle » ; ne pas refaire la vidéo sur l'attente de GTA 6, parler uniquement de l'audience."
-  },
-  "veille-20261130-3": {
-   "type": "video",
-   "url": "https://www.ggrecon.com/articles/roblox-top-games-still-halloween-thanksgiving/",
-   "note": "Ton léger et amusé, calendrier animé Halloween → Thanksgiving → Noël, aucun élément effrayant (citrouilles stylisées seulement), sans image de jeu."
-  },
-  "veille-20261130-4": {
-   "type": "video",
-   "url": "https://www.ggrecon.com/articles/roblox-most-liked-games-like-ratio/",
-   "note": "Angle classement animé façon podium (top 5 des taux de like), ton enthousiaste, public jeunes joueurs Roblox ; ne pas répéter la proposition de jeu déjà faite sur ce titre."
-  },
-  "veille-20261130-5": {
-   "type": "roblox",
-   "url": "https://www.roblox.com/games/91652462379782",
-   "note": "Boucle simple : réussir un test → permis → jobs de livraison → acheter de meilleures voitures ; ville minimale, aucun asset copié, nom et thème originaux."
-  },
-  "veille-20261130-6": {
-   "type": "roblox",
-   "url": "https://www.roblox.com/games/73547227876007",
-   "note": "Version très simplifiée : arène, personnages mous qui se poussent hors de la plateforme, bots, aucun sang ni armes réalistes, ton comique ; thème et assets originaux."
   }
  },
  "agents": {
