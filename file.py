@@ -29,7 +29,7 @@ VEILLE_TOUTES_LES = 22 * 3600
 ROBLOX_TOUTES_LES = 48 * 3600
 JEU_ROBLOX = Path(os.environ.get("JEU_ROBLOX") or (BASE / "jeu" if (BASE / "jeu").exists() else Path.home() / "Projets" / "balaye-simulator"))
 ROJO = shutil.which("rojo") or str(Path.home() / "AppData/Local/Microsoft/WinGet/Packages/Rojo.Rojo_Microsoft.Winget.Source_8wekyb3d8bbwe/rojo.exe")
-ATTENTE = ("pret", "revoir")  # vidéos qui attendent ta réponse
+ATTENTE = ("pret",)  # vidéos qui attendent ta réponse ; un 🔁 sans remarque ne bloque plus la fabrication
 MAX_EN_ATTENTE = 3  # au-delà, la voie vidéo fait une pause pour ne pas produire dans le vide
 REGLES = {("valider", "pret"): "valide", ("valider", "revoir"): "valide", ("valider", "a_reprendre"): "valide",
           ("valider", "erreur"): "valide", ("revoir", "pret"): "revoir",
