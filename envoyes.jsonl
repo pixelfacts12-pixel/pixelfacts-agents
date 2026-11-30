@@ -195,3 +195,10 @@
 {"message_id": "1576581146844602649", "item": "controleur", "boutons": false}
 {"message_id": "1576676810266120364", "item": "controleur", "boutons": false}
 {"message_id": "1576714555373916255", "item": "chef", "boutons": false}
+{"message_id": "1576785547480014991", "item": "veille-20261130", "boutons": false}
+{"message_id": "1576785549044482129", "item": "veille-20261130-1", "boutons": true}
+{"message_id": "1576785557567180883", "item": "veille-20261130-2", "boutons": true}
+{"message_id": "1576785565171581115", "item": "veille-20261130-3", "boutons": true}
+{"message_id": "1576785575652892906", "item": "veille-20261130-4", "boutons": true}
+{"message_id": "1576785582909161508", "item": "veille-20261130-5", "boutons": true}
+{"message_id": "1576785591192780852", "item": "veille-20261130-6", "boutons": true}

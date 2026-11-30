@@ -1,0 +1,48 @@
+{
+ "status": "veille",
+ "telegram": "🔎 Veille du jour : Brookhaven vs record GTA 5, 420 M d'heures de streams GTA 6, Roblox encore en Halloween, plus 2 idées de jeux Roblox (permis de conduire, duel ragdoll).",
+ "propositions": [
+  {
+   "type": "video",
+   "titre": "Brookhaven a battu le record de GTA 5 sur Steam",
+   "url": "https://www.ggrecon.com/articles/brookhaven-more-players-than-gta-5-steam-record/",
+   "pourquoi": "GGRecon (16/11/2026) : Brookhaven RP a atteint 449 869 joueurs simultanés le 14/11/2026, contre un peu plus de 360 000 pour le record Steam de GTA 5 (2015, SteamDB). Comparaison choc et chiffrée, idéale en animation.",
+   "note": "Angle David contre Goliath en deux barres animées, ton neutre ; préciser que la comparaison n'est pas parfaite (Steam seul contre toutes plateformes Roblox) ; aucune image de jeu ni logo."
+  },
+  {
+   "type": "video",
+   "titre": "GTA 6 : 420 millions d'heures regardées en une semaine",
+   "url": "https://www.ggrecon.com/articles/gta-6-420-million-hours-watched/",
+   "pourquoi": "GGRecon (29/11/2026, d'après Streams Charts) : 420 M d'heures de streams en 7 jours, presque le triple du précédent record (bêta de Valorant, 2020), pic de 7,91 M de spectateurs. Sujet chaud, chiffres forts.",
+   "note": "Angle compteurs et records, pas de scène du jeu ni logo Rockstar, mention « animation non officielle » ; ne pas refaire la vidéo sur l'attente de GTA 6, parler uniquement de l'audience."
+  },
+  {
+   "type": "video",
+   "titre": "Roblox : 10 jeux du top sont encore en mode Halloween",
+   "url": "https://www.ggrecon.com/articles/roblox-top-games-still-halloween-thanksgiving/",
+   "pourquoi": "GGRecon (23/11/2026) : sur le classement US du 22/11, 10 jeux sur 98 gardent l'étiquette Halloween (607 795 joueurs, plus d'un joueur sur neuf), contre 4 Thanksgiving et 1 Noël. Fait insolite et vérifiable.",
+   "note": "Ton léger et amusé, calendrier animé Halloween → Thanksgiving → Noël, aucun élément effrayant (citrouilles stylisées seulement), sans image de jeu."
+  },
+  {
+   "type": "video",
+   "titre": "Le jeu Roblox le mieux noté a 19 jours",
+   "url": "https://www.ggrecon.com/articles/roblox-most-liked-games-like-ratio/",
+   "pourquoi": "GGRecon (25/11/2026) : Shoot Arrows For Animals! (créé le 5/11/2026) est n°1 du classement par taux de like, 98,7 % sur 44 987 votes, devant des jeux bien plus anciens ; l'API Roblox montre ~19 900 joueurs et ~24 M de visites le 30/11.",
+   "note": "Angle classement animé façon podium (top 5 des taux de like), ton enthousiaste, public jeunes joueurs Roblox ; ne pas répéter la proposition de jeu déjà faite sur ce titre."
+  },
+  {
+   "type": "roblox",
+   "titre": "Simulateur de permis de conduire et de voitures à débloquer",
+   "url": "https://www.roblox.com/games/91652462379782",
+   "pourquoi": "API Roblox 30/11/2026 : Can You Pass A Driving Test? (Simulation), créé le 18/10/2026, ~12 100 joueurs, 42 M de visites, 87 % de votes positifs (33 671 pour / 4 892 contre).",
+   "note": "Boucle simple : réussir un test → permis → jobs de livraison → acheter de meilleures voitures ; ville minimale, aucun asset copié, nom et thème originaux."
+  },
+  {
+   "type": "roblox",
+   "titre": "Duel physique rigolo à ragdoll, sans sang (type Half Punch)",
+   "url": "https://www.roblox.com/games/73547227876007",
+   "pourquoi": "API Roblox 30/11/2026 : Half Punch (créé le 26/10/2026), ~44 500 joueurs, 30,7 M de visites, 92 % de votes positifs (91 034 pour / 7 696 contre) ; jeu de combat physique, parties courtes.",
+   "note": "Version très simplifiée : arène, personnages mous qui se poussent hors de la plateforme, bots, aucun sang ni armes réalistes, ton comique ; thème et assets originaux."
+  }
+ ]
+}
