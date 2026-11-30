@@ -405,18 +405,20 @@
    "id": "veille-20261126-1",
    "url": "https://www.gematsu.com/2026/09/dragon-quest-series-shipments-and-digital-sales-top-100-million",
    "note": "Frise 1986 → 2026 et compteur jusqu'à 100 M, ton nostalgique, aucune image ni logo du jeu, Pixel en explorateur.",
-   "status": "pret",
+   "status": "programme",
    "recu": 1795690831.7500522,
    "essais": 0,
    "reprises": 0,
    "remarques": [],
-   "video_url": "https://pixelfacts12-pixel.github.io/pixelfacts-media/videos/20261130-195628-veille-20261126-1.mp4"
+   "video_url": "https://pixelfacts12-pixel.github.io/pixelfacts-media/videos/20261130-195628-veille-20261126-1.mp4",
+   "legende_json": "/home/runner/work/pixelfacts-agents/pixelfacts-agents/items/veille-20261126-1/legende.json",
+   "titre_pub": "📤 Titre choisi : Dragon Quest : 100 millions ! ⚔️ #shorts"
   },
   {
    "id": "veille-20261126-2",
    "url": "https://beatcopgame.com/?p=73853",
    "note": "Graphique animé 12,4 → 16,3 → 17 M, ton neutre et factuel, aucune scène du jeu.",
-   "status": "pret",
+   "status": "valide",
    "recu": 1795690831.7500553,
    "essais": 0,
    "reprises": 0,
@@ -564,7 +566,7 @@
    "remarques": []
   }
  ],
- "ev_lus": 116,
+ "ev_lus": 118,
  "veille": {
   "derniere": 1796005369.51152,
   "essais": 0
