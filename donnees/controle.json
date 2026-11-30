@@ -15,7 +15,11 @@
   "Buffer : plus aucune vidéo programmée sur instagram (valide des vidéos dans Discord)"
  ],
  "reparations": [],
- "a_relancer": [],
+ "a_relancer": [
+  "veille-20261119-4",
+  "veille-20261120-1",
+  "veille-20261121-1"
+ ],
  "signales": {
   "Buffer : publication youtube en erreur (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.)": 1795979444.5717123,
   "Buffer : plus aucune vidéo programmée sur instagram (valide des vidéos dans Discord)": 1796046633.6745698
