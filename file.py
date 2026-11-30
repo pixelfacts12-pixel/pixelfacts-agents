@@ -285,7 +285,7 @@ def apres_publication(it, r):
         it["status"], it["essais"] = "programme", 0
         it.pop("attente_buffer", None)
         it.pop("prochain_essai", None)
-        quand = ", ".join(f"{k} : {heure_suisse(v.get('dueAt'))}" for k, v in res["buffer"].items())
+        quand = ", ".join(f"{k} : {heure_suisse(v.get('dueAt'))}" for k, v in res["buffer"].items() if not v.get("deja"))
         message(it, r.get("telegram", "") + "\nProgrammée sur YouTube Shorts et Instagram Reels (" + quand + ", heure suisse).")
         return
     detail = json.dumps(res.get("buffer") or res.get("detail"), ensure_ascii=False)
@@ -352,13 +352,16 @@ def agents_sans_ia(st):
                                creationflags=FLAGS)
             except Exception as e:
                 log.write(f"erreur : {e!r}\n")
-    # réparations demandées par le Contrôleur (ex. publication Buffer en erreur -> on reprogramme une fois)
+    # réparations demandées par le Contrôleur (ex. publication Buffer en erreur -> on reprogramme, 3 fois max)
     controle = BASE / "donnees" / "controle.json"
     if controle.exists():
         c = json.loads(controle.read_text(encoding="utf-8"))
         for i in st["items"]:
-            if i["id"] in c.get("a_relancer", []) and not i.get("relance_buffer"):
-                i["status"], i["relance_buffer"] = "valide", True
+            if i["id"] in c.get("a_relancer", []) and i["status"] == "programme":
+                i["status"], i["nb_relances"] = "valide", i.get("nb_relances", 0) + 1
+                leg = BASE / "items" / i["id"] / "legende.json"
+                if not i.get("legende_json") and leg.is_file():
+                    i["legende_json"] = str(leg)  # titre déjà écrit : pas besoin de relancer Claude
                 i.pop("prochain_essai", None)
         if c.get("a_relancer"):
             c["a_relancer"] = []

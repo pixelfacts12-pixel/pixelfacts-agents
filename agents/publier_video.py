@@ -7,6 +7,7 @@ legende.json : {"titre": "...", "legende": "texte + hashtags", "pour_enfants": f
 Réglages (~/.config/file-videos/) : buffer_api_key.txt, github.json {"user": "...", "repo": "..."}, github_token.txt
 """
 import json, re, shutil, subprocess, sys, time, urllib.error, urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 CONFDIR = Path.home() / ".config" / "file-videos"
@@ -100,6 +101,55 @@ def deja_programmees(url):
     return trouves
 
 
+def heure_locale(t):
+    """Heure suisse (sert seulement à rester entre 12 h et 21 h)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return t.astimezone(ZoneInfo("Europe/Zurich"))
+    except Exception:
+        return t.astimezone(timezone(timedelta(hours=1)))
+
+
+def choisir_creneau(occupes, maintenant):
+    """Prochaine heure libre sur YouTube. Buffer gratuit accepte 2 Shorts par 24 h GLISSANTES et par chaîne : trois envois de
+    suite doivent donc couvrir plus de 24 h (marge 10 min). On reste entre 12 h et 21 h suisses, à 4 h au moins l'un de l'autre."""
+    t = (maintenant + timedelta(minutes=20)).replace(second=0, microsecond=0)
+    t += timedelta(minutes=-t.minute % 5)
+    for _ in range(60 * 288):  # 60 jours, par pas de 5 min
+        if 12 <= heure_locale(t).hour < 21 and all(abs(t - o) >= timedelta(hours=4) for o in occupes):
+            tous = sorted([*occupes, t])
+            n = tous.index(t)
+            if all(tous[k + 2] - tous[k] >= timedelta(hours=24, minutes=10)
+                   for k in range(max(0, n - 2), n + 1) if k + 2 < len(tous)):
+                return t
+        t += timedelta(minutes=5)
+    raise RuntimeError("aucun créneau YouTube libre")
+
+
+def creneau_youtube():
+    q = """query($i: PostsInput!) { posts(input: $i, first: 100, after: $apres) { pageInfo { hasNextPage endCursor }
+      edges { node { channelService dueAt sentAt } } } }""".replace("($i: PostsInput!)", "($i: PostsInput!, $apres: String)")
+    occupes = []
+    limite = datetime.now(timezone.utc) - timedelta(days=3)
+    for statut in ("sent", "sending", "scheduled"):
+        apres = None
+        while True:
+            r = buffer(q, {"i": {"organizationId": ORGANISATION, "filter": {"status": [statut]}}, "apres": apres})
+            if r.get("errors"):
+                raise RuntimeError(f"Buffer : {r['errors']}")
+            page = r["data"]["posts"]
+            for e in page["edges"]:
+                quand = e["node"].get("sentAt") or e["node"].get("dueAt")
+                if e["node"]["channelService"] == "youtube" and quand:
+                    d = datetime.fromisoformat(quand.replace("Z", "+00:00"))
+                    if d > limite:
+                        occupes.append(d)
+            if not page["pageInfo"]["hasNextPage"]:
+                break
+            apres = page["pageInfo"]["endCursor"]
+    return choisir_creneau(occupes, datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
 def programmer(url, leg):
     resultats = deja_programmees(url)
     for service, canal in CANAUX.items():
@@ -111,6 +161,8 @@ def programmer(url, leg):
                 {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}})
         entree = {"channelId": canal, "text": leg["legende"], "schedulingType": "automatic", "mode": "addToQueue",
                   "assets": [{"video": {"url": url, "metadata": {"thumbnailOffset": 1000}}}], "metadata": meta}
+        if service == "youtube":
+            entree.update(mode="customScheduled", dueAt=creneau_youtube())  # 2 Shorts max par 24 h
         r = buffer(MUTATION, {"i": entree})
         res = (r.get("data") or {}).get("createPost") or {}
         resultats[service] = res.get("post") or {"erreur": res.get("message") or r.get("errors")}

@@ -9,7 +9,7 @@ Il vérifie :
   - GitHub : robots en échec ces 6 dernières heures.
 Il écrit donnees/controle.json (dernier bilan, lu par le Chef).
 """
-import json, time, urllib.error, urllib.request, uuid
+import json, re, time, urllib.error, urllib.request, uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -42,6 +42,13 @@ def posts(statut):
     return [e["node"] for e in ((r.get("data") or {}).get("posts") or {}).get("edges", [])]
 
 
+def idee(p):
+    """Nom de l'idée dans l'adresse de la vidéo (AAAAMMJJ-HHMMSS-<idée>.mp4), le même pour toutes les versions."""
+    nom = (((p.get("assets") or [{}])[0] or {}).get("source") or "").rsplit("/", 1)[-1]
+    m = re.match(r"\d{8}-\d{6}-(.+)\.mp4$", nom)
+    return m.group(1) if m else nom
+
+
 def public(lien):
     try:
         if "youtube" in lien:
@@ -63,13 +70,22 @@ def controler():
     # 1. Buffer
     try:
         programmes, envoyes, erreurs = posts("scheduled"), posts("sent"), posts("error")
+        sorties = {(p["channelService"], idee(p)) for p in programmes + envoyes + posts("sending")}
+        ratees = {}  # une seule entrée par vidéo et par réseau, même après plusieurs échecs
         for p in erreurs:
-            src = ((p.get("assets") or [{}])[0] or {}).get("source", "")
-            it = next((i for i in items if i.get("video_url") and i["video_url"] in src), None)
-            problemes.append(f"Buffer : publication {p['channelService']} en erreur ({(p.get('error') or {}).get('message', '?')})")
-            if it and it["status"] == "programme" and not it.get("relance_buffer"):
-                a_relancer.append(it["id"])  # réparation appliquée par la file (file.py)
-                reparations.append(f"je reprogramme {it['id']} automatiquement")
+            cle = (p["channelService"], idee(p))
+            if cle not in sorties:  # sinon la vidéo est déjà ressortie ou reprogrammée : rien à signaler
+                ratees[cle] = (p.get("error") or {}).get("message", "?")
+        for (service, nom), erreur in ratees.items():
+            it = next((i for i in items if i["id"] == nom), None)
+            if it and it["status"] == "valide":
+                continue  # reprogrammation déjà en cours
+            if it and it["status"] == "programme" and it.get("nb_relances", 0) < 3:
+                if nom not in a_relancer:
+                    a_relancer.append(nom)  # réparation appliquée par la file (file.py), sans déranger Alex
+                    reparations.append(f"je reprogramme {nom} automatiquement")
+            else:
+                problemes.append(f"Buffer : {nom} n'est pas sortie sur {service} ({erreur})")
         for p in programmes:
             d = date(p.get("dueAt"))
             if d and (maintenant() - d).total_seconds() > 45 * 60:
@@ -122,9 +138,9 @@ def main():
     deja = {p: t for p, t in deja.items() if p in problemes}  # on oublie ce qui est réglé
     sortie.write_text(json.dumps({"date": maintenant().isoformat(), "problemes": problemes, "reparations": reparations,
                                   "a_relancer": a_relancer, "signales": deja}, ensure_ascii=False, indent=1), encoding="utf-8")
-    if nouveaux or reparations:
-        texte = "🛡️ **Contrôleur** : " + ("j'ai trouvé un souci" if nouveaux else "petite réparation faite") + "\n"
-        texte += "\n".join("⚠️ " + p for p in nouveaux) + ("\n" if nouveaux else "")
+    if nouveaux:  # les réparations seules se font en silence (elles sont dans le bilan du Chef)
+        texte = "🛡️ **Contrôleur** : j'ai trouvé un souci\n"
+        texte += "\n".join("⚠️ " + p for p in nouveaux) + "\n"
         texte += "\n".join("🔧 " + r for r in reparations)
         (BASE / "outbox").mkdir(exist_ok=True)
         (BASE / "outbox" / f"{time.time_ns()}-{uuid.uuid4().hex[:6]}.json").write_text(
