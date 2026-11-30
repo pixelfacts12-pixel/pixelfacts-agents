@@ -416,11 +416,12 @@
    "id": "veille-20261126-2",
    "url": "https://beatcopgame.com/?p=73853",
    "note": "Graphique animé 12,4 → 16,3 → 17 M, ton neutre et factuel, aucune scène du jeu.",
-   "status": "a_faire",
+   "status": "pret",
    "recu": 1795690831.7500553,
    "essais": 0,
    "reprises": 0,
-   "remarques": []
+   "remarques": [],
+   "video_url": "https://pixelfacts12-pixel.github.io/pixelfacts-media/videos/20261130-203601-veille-20261126-2.mp4"
   },
   {
    "id": "veille-20261126-3",
@@ -609,7 +610,7 @@
   "roblox_tendances": 1796053834.2477179,
   "roblox_stats": 1796058079.3642385,
   "chef": 1795988443.1879575,
-  "controleur": 1796057435.838066
+  "controleur": 1796070193.9096904
  },
  "roblox_derniere": 1795213300.7825432
 }

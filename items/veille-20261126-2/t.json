@@ -1,0 +1,480 @@
+[
+ {
+  "debut": 0.0,
+  "fin": 3.4,
+  "texte": "Savais-tu qu'Ark Raider vient de dépasser 17 millions d'exemplaires vendus ?",
+  "mots": [
+   {
+    "mot": "Savais",
+    "debut": 0.0,
+    "fin": 0.46
+   },
+   {
+    "mot": "-tu",
+    "debut": 0.46,
+    "fin": 0.54
+   },
+   {
+    "mot": "qu",
+    "debut": 0.54,
+    "fin": 0.68
+   },
+   {
+    "mot": "'Ark",
+    "debut": 0.68,
+    "fin": 0.82
+   },
+   {
+    "mot": "Raider",
+    "debut": 0.82,
+    "fin": 1.0
+   },
+   {
+    "mot": "vient",
+    "debut": 1.0,
+    "fin": 1.26
+   },
+   {
+    "mot": "de",
+    "debut": 1.26,
+    "fin": 1.36
+   },
+   {
+    "mot": "dépasser",
+    "debut": 1.36,
+    "fin": 1.74
+   },
+   {
+    "mot": "17",
+    "debut": 1.74,
+    "fin": 2.0
+   },
+   {
+    "mot": "millions",
+    "debut": 2.0,
+    "fin": 2.28
+   },
+   {
+    "mot": "d",
+    "debut": 2.28,
+    "fin": 2.42
+   },
+   {
+    "mot": "'exemplaires",
+    "debut": 2.42,
+    "fin": 2.8
+   },
+   {
+    "mot": "vendus",
+    "debut": 2.8,
+    "fin": 3.1
+   },
+   {
+    "mot": "?",
+    "debut": 3.1,
+    "fin": 3.4
+   }
+  ]
+ },
+ {
+  "debut": 4.22,
+  "fin": 5.98,
+  "texte": "Le jeu est sorti en octobre 2025.",
+  "mots": [
+   {
+    "mot": "Le",
+    "debut": 4.22,
+    "fin": 4.32
+   },
+   {
+    "mot": "jeu",
+    "debut": 4.32,
+    "fin": 4.48
+   },
+   {
+    "mot": "est",
+    "debut": 4.48,
+    "fin": 4.62
+   },
+   {
+    "mot": "sorti",
+    "debut": 4.62,
+    "fin": 4.9
+   },
+   {
+    "mot": "en",
+    "debut": 4.9,
+    "fin": 5.0
+   },
+   {
+    "mot": "octobre",
+    "debut": 5.0,
+    "fin": 5.4
+   },
+   {
+    "mot": "2025.",
+    "debut": 5.4,
+    "fin": 5.98
+   }
+  ]
+ },
+ {
+  "debut": 7.22,
+  "fin": 9.98,
+  "texte": "10 semaines plus tard, en janvier, 12,4 millions.",
+  "mots": [
+   {
+    "mot": "10",
+    "debut": 7.22,
+    "fin": 7.46
+   },
+   {
+    "mot": "semaines",
+    "debut": 7.46,
+    "fin": 7.66
+   },
+   {
+    "mot": "plus",
+    "debut": 7.66,
+    "fin": 7.86
+   },
+   {
+    "mot": "tard,",
+    "debut": 7.86,
+    "fin": 8.16
+   },
+   {
+    "mot": "en",
+    "debut": 8.42,
+    "fin": 8.48
+   },
+   {
+    "mot": "janvier,",
+    "debut": 8.48,
+    "fin": 8.8
+   },
+   {
+    "mot": "12",
+    "debut": 9.04,
+    "fin": 9.18
+   },
+   {
+    "mot": ",4",
+    "debut": 9.18,
+    "fin": 9.72
+   },
+   {
+    "mot": "millions.",
+    "debut": 9.72,
+    "fin": 9.98
+   }
+  ]
+ },
+ {
+  "debut": 11.14,
+  "fin": 13.82,
+  "texte": "En août, l'éditeur Nexon annonçait 16,3 millions.",
+  "mots": [
+   {
+    "mot": "En",
+    "debut": 11.14,
+    "fin": 11.34
+   },
+   {
+    "mot": "août,",
+    "debut": 11.34,
+    "fin": 11.52
+   },
+   {
+    "mot": "l",
+    "debut": 11.84,
+    "fin": 11.92
+   },
+   {
+    "mot": "'éditeur",
+    "debut": 11.92,
+    "fin": 12.24
+   },
+   {
+    "mot": "Nexon",
+    "debut": 12.24,
+    "fin": 12.52
+   },
+   {
+    "mot": "annonçait",
+    "debut": 12.52,
+    "fin": 12.88
+   },
+   {
+    "mot": "16",
+    "debut": 12.88,
+    "fin": 13.04
+   },
+   {
+    "mot": ",3",
+    "debut": 13.04,
+    "fin": 13.56
+   },
+   {
+    "mot": "millions.",
+    "debut": 13.56,
+    "fin": 13.82
+   }
+  ]
+ },
+ {
+  "debut": 14.540000000000001,
+  "fin": 18.22,
+  "texte": "Et le 10 novembre, dans son rapport trimestriel, plus de 17 millions.",
+  "mots": [
+   {
+    "mot": "Et",
+    "debut": 14.540000000000001,
+    "fin": 15.06
+   },
+   {
+    "mot": "le",
+    "debut": 15.06,
+    "fin": 15.16
+   },
+   {
+    "mot": "10",
+    "debut": 15.16,
+    "fin": 15.26
+   },
+   {
+    "mot": "novembre,",
+    "debut": 15.26,
+    "fin": 15.68
+   },
+   {
+    "mot": "dans",
+    "debut": 15.98,
+    "fin": 16.04
+   },
+   {
+    "mot": "son",
+    "debut": 16.04,
+    "fin": 16.2
+   },
+   {
+    "mot": "rapport",
+    "debut": 16.2,
+    "fin": 16.42
+   },
+   {
+    "mot": "trimestriel,",
+    "debut": 16.42,
+    "fin": 17.06
+   },
+   {
+    "mot": "plus",
+    "debut": 17.42,
+    "fin": 17.52
+   },
+   {
+    "mot": "de",
+    "debut": 17.52,
+    "fin": 17.64
+   },
+   {
+    "mot": "17",
+    "debut": 17.64,
+    "fin": 17.9
+   },
+   {
+    "mot": "millions.",
+    "debut": 17.9,
+    "fin": 18.22
+   }
+  ]
+ },
+ {
+  "debut": 19.240000000000002,
+  "fin": 21.62,
+  "texte": "Nexon attribue ce cap à la mise à jour Frozen Trail.",
+  "mots": [
+   {
+    "mot": "Nexon",
+    "debut": 19.240000000000002,
+    "fin": 19.76
+   },
+   {
+    "mot": "attribue",
+    "debut": 19.76,
+    "fin": 20.08
+   },
+   {
+    "mot": "ce",
+    "debut": 20.08,
+    "fin": 20.22
+   },
+   {
+    "mot": "cap",
+    "debut": 20.22,
+    "fin": 20.38
+   },
+   {
+    "mot": "à",
+    "debut": 20.38,
+    "fin": 20.54
+   },
+   {
+    "mot": "la",
+    "debut": 20.54,
+    "fin": 20.6
+   },
+   {
+    "mot": "mise",
+    "debut": 20.6,
+    "fin": 20.74
+   },
+   {
+    "mot": "à",
+    "debut": 20.74,
+    "fin": 20.86
+   },
+   {
+    "mot": "jour",
+    "debut": 20.86,
+    "fin": 21.02
+   },
+   {
+    "mot": "Frozen",
+    "debut": 21.02,
+    "fin": 21.3
+   },
+   {
+    "mot": "Trail.",
+    "debut": 21.3,
+    "fin": 21.62
+   }
+  ]
+ },
+ {
+  "debut": 22.84,
+  "fin": 25.78,
+  "texte": "12, 16, 17, le compteur continue de grimper.",
+  "mots": [
+   {
+    "mot": "12,",
+    "debut": 22.84,
+    "fin": 23.12
+   },
+   {
+    "mot": "16,",
+    "debut": 23.42,
+    "fin": 23.64
+   },
+   {
+    "mot": "17,",
+    "debut": 23.98,
+    "fin": 24.3
+   },
+   {
+    "mot": "le",
+    "debut": 24.58,
+    "fin": 24.66
+   },
+   {
+    "mot": "compteur",
+    "debut": 24.66,
+    "fin": 24.96
+   },
+   {
+    "mot": "continue",
+    "debut": 24.96,
+    "fin": 25.3
+   },
+   {
+    "mot": "de",
+    "debut": 25.3,
+    "fin": 25.48
+   },
+   {
+    "mot": "grimper.",
+    "debut": 25.48,
+    "fin": 25.78
+   }
+  ]
+ },
+ {
+  "debut": 26.66,
+  "fin": 28.88,
+  "texte": "Abonne-toi à Pixel Facts pour le prochain fait.",
+  "mots": [
+   {
+    "mot": "Abonne",
+    "debut": 26.66,
+    "fin": 27.18
+   },
+   {
+    "mot": "-toi",
+    "debut": 27.18,
+    "fin": 27.36
+   },
+   {
+    "mot": "à",
+    "debut": 27.36,
+    "fin": 27.5
+   },
+   {
+    "mot": "Pixel",
+    "debut": 27.5,
+    "fin": 27.7
+   },
+   {
+    "mot": "Facts",
+    "debut": 27.7,
+    "fin": 28.08
+   },
+   {
+    "mot": "pour",
+    "debut": 28.08,
+    "fin": 28.26
+   },
+   {
+    "mot": "le",
+    "debut": 28.26,
+    "fin": 28.36
+   },
+   {
+    "mot": "prochain",
+    "debut": 28.36,
+    "fin": 28.6
+   },
+   {
+    "mot": "fait.",
+    "debut": 28.6,
+    "fin": 28.88
+   }
+  ]
+ },
+ {
+  "debut": 30.020000000000003,
+  "fin": 30.22,
+  "texte": "Sous-titrage ST' 501",
+  "mots": [
+   {
+    "mot": "Sous",
+    "debut": 30.020000000000003,
+    "fin": 30.080000000000002
+   },
+   {
+    "mot": "-titrage",
+    "debut": 30.080000000000002,
+    "fin": 30.14
+   },
+   {
+    "mot": "ST'",
+    "debut": 30.14,
+    "fin": 30.16
+   },
+   {
+    "mot": "501",
+    "debut": 30.18,
+    "fin": 30.22
+   }
+  ]
+ }
+]
