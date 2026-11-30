@@ -418,12 +418,14 @@
    "id": "veille-20261126-2",
    "url": "https://beatcopgame.com/?p=73853",
    "note": "Graphique animé 12,4 → 16,3 → 17 M, ton neutre et factuel, aucune scène du jeu.",
-   "status": "valide",
+   "status": "programme",
    "recu": 1795690831.7500553,
    "essais": 0,
    "reprises": 0,
    "remarques": [],
-   "video_url": "https://pixelfacts12-pixel.github.io/pixelfacts-media/videos/20261130-205327-veille-20261126-2.mp4"
+   "video_url": "https://pixelfacts12-pixel.github.io/pixelfacts-media/videos/20261130-205327-veille-20261126-2.mp4",
+   "legende_json": "/home/runner/work/pixelfacts-agents/pixelfacts-agents/items/veille-20261126-2/legende.json",
+   "titre_pub": "📤 Titre choisi : ARC Raiders : 17 millions de ventes ! 📈 #shorts"
   },
   {
    "id": "veille-20261126-3",
