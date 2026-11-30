@@ -1,7 +1,7 @@
 import {AbsoluteFill, Audio, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Sequence, Easing} from 'remotion';
 import {loadFont} from '@remotion/google-fonts/Fredoka';
 import {BEATS, WORDS, Beat, TOTAL as TOTAL_S} from './beats';
-const MUSVOL = 0.065;
+const MUSVOL = 0.063;
 
 const {fontFamily} = loadFont();
 const IMGS = ['a', 'b', 'c', 'd', 'e'];
@@ -14,9 +14,15 @@ const big = (size: number, color: string, extra: React.CSSProperties = {}): Reac
 // rotation de sons différents (whoosh + pops), jamais le même deux fois de suite
 const SFX = ['whoosh_1', 'pop1', 'whoosh_5', 'whoosh_2', 'pop2', 'whoosh_7', 'whoosh_3', 'pop3', 'whoosh_8', 'whoosh_4', 'whoosh_6'];
 
-const PV = [12.4, 16.3, 17];
-const valAt = (x: number) => { const k = Math.min(1, x / 0.5 > 1 ? 1 : x / 0.5); if (x <= 0.5) return PV[0] + (PV[1] - PV[0]) * (x / 0.5); return PV[1] + (PV[2] - PV[1]) * ((x - 0.5) / 0.5) + 0 * k; };
-const curveY = (x: number) => (valAt(x) - 11) / 7;
+const KEYS: [number, number][] = [[0, 0.01], [0.2, 0.1], [0.4, 0.27], [0.6, 0.5], [0.8, 0.76], [1, 1]];
+const curveY = (x: number) => {
+  for (let i = 1; i < KEYS.length; i++) if (x <= KEYS[i][0]) {
+    const [x0, y0] = KEYS[i - 1]; const [x1, y1] = KEYS[i]; const u = (x - x0) / (x1 - x0);
+    return y0 + (y1 - y0) * (u * u * (3 - 2 * u));
+  }
+  return KEYS[KEYS.length - 1][1];
+};
+
 const Cubes: React.FC<{frame: number; accent: string}> = ({frame, accent}) => (
   <AbsoluteFill style={{overflow: 'hidden'}}>
     {Array.from({length: 14}).map((_, i) => {
@@ -50,28 +56,26 @@ const Caption: React.FC<{t: number; frame: number; fps: number; accent: string}>
   </div>;
 };
 
+const VALS = [12.4, 16.3, 17];
+const LABS = ['JANV.', 'ÉTÉ', 'NOV.'];
 const Chart: React.FC<{beat: Beat; p: number}> = ({beat, p}) => {
-  const W = 960, H = 800;
-  const reveal = (beat.r0 ?? 0) + ((beat.r1 ?? 1) - (beat.r0 ?? 0)) * p;
-  const pts: string[] = [];
-  const N = 120;
-  for (let i = 0; i <= N; i++) { const x = (i / N) * reveal; pts.push(`${(x * W).toFixed(1)},${(H - curveY(x) * (H - 40) - 10).toFixed(1)}`); }
-  const tx = reveal * W; const ty = H - curveY(reveal) * (H - 40) - 10;
-  const val = valAt(reveal);
-  return <div style={{width: 1010, borderRadius: 70, border: `10px solid ${beat.accent}`, background: 'rgba(40,20,80,0.78)', padding: '30px 0 30px', display: 'flex', flexDirection: 'column', alignItems: 'center', boxShadow: `0 0 90px ${beat.accent}88`}}>
-    <div style={big(230, '#fff', {textShadow: `0 0 50px ${beat.accent}, 0 10px 0 ${OUT}`, whiteSpace: 'nowrap', padding: 0})}>{reveal > 0.995 ? '17+' : val.toFixed(1).replace('.', ',')} M</div>
-    <svg width={W} height={H} style={{marginTop: 10, overflow: 'visible'}}>
-      {[0.25, 0.5, 0.75].map((g) => <line key={g} x1={0} x2={W} y1={H * g} y2={H * g} stroke="#ffffff22" strokeWidth={4} />)}
-      <polygon points={`0,${H} ${pts.join(' ')} ${tx},${H}`} fill={beat.accent} opacity={0.3} />
-      <polyline points={pts.join(' ')} fill="none" stroke={OUT} strokeWidth={34} strokeLinejoin="round" strokeLinecap="round" />
-      <polyline points={pts.join(' ')} fill="none" stroke={beat.accent} strokeWidth={20} strokeLinejoin="round" strokeLinecap="round" />
-      <circle cx={tx} cy={ty} r={30} fill="#fff" stroke={OUT} strokeWidth={10} />
-    </svg>
-    <div style={{display: 'flex', justifyContent: 'space-between', width: W, marginTop: 6}}>
-      {['JANV.', 'AOÛT', 'NOV.'].map((y, i) => <span key={y} style={{...big(60, i / 2 <= reveal + 0.01 ? '#fff' : '#ffffff55', {padding: 0}), WebkitTextStroke: '5px ' + OUT}}>{y}</span>)}
+  const reveal = (beat.r0 ?? 0) + ((beat.r1 ?? 3) - (beat.r0 ?? 0)) * p;
+  const H = 820;
+  return <div style={{width: 1010, borderRadius: 70, border: `10px solid ${beat.accent}`, background: 'rgba(40,20,80,0.78)', padding: '40px 0 40px', display: 'flex', flexDirection: 'column', alignItems: 'center', boxShadow: `0 0 90px ${beat.accent}88`}}>
+    <div style={{display: 'flex', alignItems: 'flex-end', justifyContent: 'space-around', width: 940, height: H + 130}}>
+      {VALS.map((v, i) => {
+        const g = Math.max(0, Math.min(1, reveal - i));
+        const h = (v / 17) * H * g;
+        return <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: 290}}>
+          <div style={big(100, '#fff', {padding: 0, whiteSpace: 'nowrap', opacity: g > 0.05 ? 1 : 0})}>{(i === 2 ? '17+' : String(v).replace('.', ','))}</div>
+          <div style={{width: 250, height: h, borderRadius: 30, background: i === 2 ? '#FFD628' : i === 1 ? '#FF5FA2' : '#5ECBFF', border: `10px solid ${OUT}`, marginTop: 14, boxShadow: `0 0 50px ${beat.accent}`}} />
+        </div>;
+      })}
     </div>
-    <div style={big(110, beat.accent, {marginTop: 10})}>{beat.label}</div>
-    {beat.sub ? <div style={big(90, '#fff', {marginTop: 4})}>{beat.sub}</div> : null}
+    <div style={{display: 'flex', justifyContent: 'space-around', width: 940, marginTop: 14}}>
+      {LABS.map((l) => <span key={l} style={big(70, '#fff', {padding: 0, width: 290})}>{l}</span>)}
+    </div>
+    <div style={big(120, beat.accent, {marginTop: 16})}>{beat.label}</div>
   </div>;
 };
 
@@ -164,7 +168,7 @@ const Stage: React.FC<{beat: Beat; localT: number; dur: number; frame: number; f
   return <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${sc})`}}>
     <div style={{fontSize: 560, lineHeight: 1, transform: `translateY(${Math.sin(frame / 7) * 18}px) rotate(${Math.sin(frame / 11) * 5}deg)`, filter: 'drop-shadow(0 24px 40px rgba(0,0,0,.55))'}}>{beat.icon}</div>
     {beat.sub && <div style={big(100, '#fff', {marginTop: 10})}>{beat.sub}</div>}
-    <div style={big(L > 17 ? 132 : L > 12 ? 160 : 200, beat.accent, {marginTop: 10, maxWidth: 1040})}>{beat.label}</div>
+    <div style={big(L > 15 ? 125 : L > 9 ? 150 : 200, beat.accent, {marginTop: 10, maxWidth: 1040})}>{beat.label}</div>
   </div>;
 };
 

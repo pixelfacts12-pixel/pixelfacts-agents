@@ -1,0 +1,483 @@
+[
+ {
+  "debut": 0.0,
+  "fin": 3.82,
+  "texte": "Savais-tu qu'Arc Rédeur vient de dépasser 17 millions d'exemplaires ?",
+  "mots": [
+   {
+    "mot": "Savais",
+    "debut": 0.0,
+    "fin": 0.46
+   },
+   {
+    "mot": "-tu",
+    "debut": 0.46,
+    "fin": 0.54
+   },
+   {
+    "mot": "qu",
+    "debut": 0.54,
+    "fin": 0.68
+   },
+   {
+    "mot": "'Arc",
+    "debut": 0.68,
+    "fin": 0.82
+   },
+   {
+    "mot": "Rédeur",
+    "debut": 0.82,
+    "fin": 1.1
+   },
+   {
+    "mot": "vient",
+    "debut": 1.1,
+    "fin": 1.24
+   },
+   {
+    "mot": "de",
+    "debut": 1.24,
+    "fin": 1.36
+   },
+   {
+    "mot": "dépasser",
+    "debut": 1.36,
+    "fin": 1.74
+   },
+   {
+    "mot": "17",
+    "debut": 1.74,
+    "fin": 1.98
+   },
+   {
+    "mot": "millions",
+    "debut": 1.98,
+    "fin": 2.28
+   },
+   {
+    "mot": "d",
+    "debut": 2.28,
+    "fin": 2.4
+   },
+   {
+    "mot": "'exemplaires",
+    "debut": 2.4,
+    "fin": 2.9
+   },
+   {
+    "mot": "?",
+    "debut": 2.9,
+    "fin": 3.82
+   }
+  ]
+ },
+ {
+  "debut": 3.82,
+  "fin": 7.82,
+  "texte": "En janvier 2026, 10 semaines après sa sortie, 12,4 millions.",
+  "mots": [
+   {
+    "mot": "En",
+    "debut": 3.82,
+    "fin": 4.14
+   },
+   {
+    "mot": "janvier",
+    "debut": 4.14,
+    "fin": 4.42
+   },
+   {
+    "mot": "2026,",
+    "debut": 4.42,
+    "fin": 5.12
+   },
+   {
+    "mot": "10",
+    "debut": 5.48,
+    "fin": 5.64
+   },
+   {
+    "mot": "semaines",
+    "debut": 5.64,
+    "fin": 5.84
+   },
+   {
+    "mot": "après",
+    "debut": 5.84,
+    "fin": 6.04
+   },
+   {
+    "mot": "sa",
+    "debut": 6.04,
+    "fin": 6.26
+   },
+   {
+    "mot": "sortie,",
+    "debut": 6.26,
+    "fin": 6.54
+   },
+   {
+    "mot": "12",
+    "debut": 6.84,
+    "fin": 6.96
+   },
+   {
+    "mot": ",4",
+    "debut": 6.96,
+    "fin": 7.54
+   },
+   {
+    "mot": "millions.",
+    "debut": 7.54,
+    "fin": 7.82
+   }
+  ]
+ },
+ {
+  "debut": 8.9,
+  "fin": 10.66,
+  "texte": "Puis 16,3 millions, à l'été.",
+  "mots": [
+   {
+    "mot": "Puis",
+    "debut": 8.9,
+    "fin": 9.12
+   },
+   {
+    "mot": "16",
+    "debut": 9.12,
+    "fin": 9.3
+   },
+   {
+    "mot": ",3",
+    "debut": 9.3,
+    "fin": 9.8
+   },
+   {
+    "mot": "millions,",
+    "debut": 9.8,
+    "fin": 10.08
+   },
+   {
+    "mot": "à",
+    "debut": 10.34,
+    "fin": 10.44
+   },
+   {
+    "mot": "l",
+    "debut": 10.44,
+    "fin": 10.48
+   },
+   {
+    "mot": "'été.",
+    "debut": 10.48,
+    "fin": 10.66
+   }
+  ]
+ },
+ {
+  "debut": 11.72,
+  "fin": 15.38,
+  "texte": "Et plus de 17 millions en novembre, selon le rapport de Nexon du 10 novembre.",
+  "mots": [
+   {
+    "mot": "Et",
+    "debut": 11.72,
+    "fin": 11.96
+   },
+   {
+    "mot": "plus",
+    "debut": 11.96,
+    "fin": 12.12
+   },
+   {
+    "mot": "de",
+    "debut": 12.12,
+    "fin": 12.28
+   },
+   {
+    "mot": "17",
+    "debut": 12.28,
+    "fin": 12.54
+   },
+   {
+    "mot": "millions",
+    "debut": 12.54,
+    "fin": 12.84
+   },
+   {
+    "mot": "en",
+    "debut": 12.84,
+    "fin": 13.02
+   },
+   {
+    "mot": "novembre,",
+    "debut": 13.02,
+    "fin": 13.42
+   },
+   {
+    "mot": "selon",
+    "debut": 13.72,
+    "fin": 13.88
+   },
+   {
+    "mot": "le",
+    "debut": 13.88,
+    "fin": 14.0
+   },
+   {
+    "mot": "rapport",
+    "debut": 14.0,
+    "fin": 14.18
+   },
+   {
+    "mot": "de",
+    "debut": 14.18,
+    "fin": 14.4
+   },
+   {
+    "mot": "Nexon",
+    "debut": 14.4,
+    "fin": 14.68
+   },
+   {
+    "mot": "du",
+    "debut": 14.68,
+    "fin": 14.8
+   },
+   {
+    "mot": "10",
+    "debut": 14.8,
+    "fin": 14.94
+   },
+   {
+    "mot": "novembre.",
+    "debut": 14.94,
+    "fin": 15.38
+   }
+  ]
+ },
+ {
+  "debut": 16.42,
+  "fin": 19.34,
+  "texte": "Nexon cite la mise à jour Frozen Trail pour expliquer cette hausse.",
+  "mots": [
+   {
+    "mot": "Nexon",
+    "debut": 16.42,
+    "fin": 16.86
+   },
+   {
+    "mot": "cite",
+    "debut": 16.86,
+    "fin": 17.02
+   },
+   {
+    "mot": "la",
+    "debut": 17.02,
+    "fin": 17.18
+   },
+   {
+    "mot": "mise",
+    "debut": 17.18,
+    "fin": 17.32
+   },
+   {
+    "mot": "à",
+    "debut": 17.32,
+    "fin": 17.44
+   },
+   {
+    "mot": "jour",
+    "debut": 17.44,
+    "fin": 17.58
+   },
+   {
+    "mot": "Frozen",
+    "debut": 17.58,
+    "fin": 17.86
+   },
+   {
+    "mot": "Trail",
+    "debut": 17.86,
+    "fin": 18.18
+   },
+   {
+    "mot": "pour",
+    "debut": 18.18,
+    "fin": 18.38
+   },
+   {
+    "mot": "expliquer",
+    "debut": 18.38,
+    "fin": 18.76
+   },
+   {
+    "mot": "cette",
+    "debut": 18.76,
+    "fin": 18.94
+   },
+   {
+    "mot": "hausse.",
+    "debut": 18.94,
+    "fin": 19.34
+   }
+  ]
+ },
+ {
+  "debut": 20.36,
+  "fin": 22.78,
+  "texte": "Un peu plus d'un an après la sortie d'octobre 2025.",
+  "mots": [
+   {
+    "mot": "Un",
+    "debut": 20.36,
+    "fin": 20.56
+   },
+   {
+    "mot": "peu",
+    "debut": 20.56,
+    "fin": 20.68
+   },
+   {
+    "mot": "plus",
+    "debut": 20.68,
+    "fin": 20.84
+   },
+   {
+    "mot": "d",
+    "debut": 20.84,
+    "fin": 20.94
+   },
+   {
+    "mot": "'un",
+    "debut": 20.94,
+    "fin": 21.0
+   },
+   {
+    "mot": "an",
+    "debut": 21.0,
+    "fin": 21.12
+   },
+   {
+    "mot": "après",
+    "debut": 21.12,
+    "fin": 21.3
+   },
+   {
+    "mot": "la",
+    "debut": 21.3,
+    "fin": 21.44
+   },
+   {
+    "mot": "sortie",
+    "debut": 21.44,
+    "fin": 21.68
+   },
+   {
+    "mot": "d",
+    "debut": 21.68,
+    "fin": 21.86
+   },
+   {
+    "mot": "'octobre",
+    "debut": 21.86,
+    "fin": 22.18
+   },
+   {
+    "mot": "2025.",
+    "debut": 22.18,
+    "fin": 22.78
+   }
+  ]
+ },
+ {
+  "debut": 24.0,
+  "fin": 25.96,
+  "texte": "Des chiffres officiels, pas une estimation.",
+  "mots": [
+   {
+    "mot": "Des",
+    "debut": 24.0,
+    "fin": 24.2
+   },
+   {
+    "mot": "chiffres",
+    "debut": 24.2,
+    "fin": 24.5
+   },
+   {
+    "mot": "officiels,",
+    "debut": 24.5,
+    "fin": 25.0
+   },
+   {
+    "mot": "pas",
+    "debut": 25.36,
+    "fin": 25.46
+   },
+   {
+    "mot": "une",
+    "debut": 25.46,
+    "fin": 25.62
+   },
+   {
+    "mot": "estimation.",
+    "debut": 25.62,
+    "fin": 25.96
+   }
+  ]
+ },
+ {
+  "debut": 27.040000000000003,
+  "fin": 29.12,
+  "texte": "Abonne-toi à Pixel Facts pour le prochain fait.",
+  "mots": [
+   {
+    "mot": "Abonne",
+    "debut": 27.040000000000003,
+    "fin": 27.46
+   },
+   {
+    "mot": "-toi",
+    "debut": 27.46,
+    "fin": 27.64
+   },
+   {
+    "mot": "à",
+    "debut": 27.64,
+    "fin": 27.76
+   },
+   {
+    "mot": "Pixel",
+    "debut": 27.76,
+    "fin": 27.94
+   },
+   {
+    "mot": "Facts",
+    "debut": 27.94,
+    "fin": 28.36
+   },
+   {
+    "mot": "pour",
+    "debut": 28.36,
+    "fin": 28.52
+   },
+   {
+    "mot": "le",
+    "debut": 28.52,
+    "fin": 28.62
+   },
+   {
+    "mot": "prochain",
+    "debut": 28.62,
+    "fin": 28.86
+   },
+   {
+    "mot": "fait.",
+    "debut": 28.86,
+    "fin": 29.12
+   }
+  ]
+ }
+]

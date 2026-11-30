@@ -7,10 +7,11 @@ while IFS='|' read -r name seed prompt; do
     if file img/$name.jpg | grep -q JPEG; then echo ok $name; sleep 8; break; else sleep 20; fi
   done
 done <<'L'
-a|41|cute cartoon robot-like glowing machines drifting over a snowy futuristic landscape, aurora sky, sci-fi adventure
-b|42|giant glowing stacked colorful cubes forming an ascending staircase to the sky, celebration confetti
-c|43|snowy frozen trail winding through icy mountains with sparkling crystals, bright blue and pink sunset
-d|44|futuristic city skyline with rising bar towers made of glowing blocks, sunrise, optimistic
-e|45|cartoon rocket ship launching from a colorful planet surface with sparkles and stars
+a|41|glowing futuristic cartoon rocket-powered city skyline at dusk with floating supply crates and a big glowing number stack, sci-fi adventure
+b|42|snowy mountain pass with a cute cartoon robot scout walking a trail, frozen blue ice crystals, winter
+c|43|cartoon sales chart style: colorful tall bars of boxes growing upwards like skyscrapers, confetti, cheerful
+d|44|cute friendly cartoon robots celebrating with confetti under a big golden number sign without text, bright
+e|45|calendar pages flying through a bright sky, autumn leaves and snowflakes, time passing, cartoon
 L
 echo done
+
