@@ -1,8 +1,10 @@
-1|+14%|Savais-tu que la Switch 2 a vendu un million de consoles au Royaume-Uni en cinquante-deux semaines seulement ?
-2|+12%|La Switch d'origine, elle, avait mis quatre-vingt-deux semaines !
-3|+13%|Trente semaines de plus, c'est une vraie course !
-4|+13%|Les plus rapides ? La Wii et la PS5, avec trente-neuf semaines !
-5|+12%|La Switch 2 est sixième, à égalité avec la Xbox One !
-6|+13%|Et c'est la deuxième console de salon de Nintendo la plus rapide, derrière la Wii !
-7|+12%|Chiffres du média The Game Business, début juin deux mille vingt-six !
-8|+14%|Abonne-toi à Pixel Facts pour le prochain fait !
++14%|Savais-tu qu'une console a battu son aînée de trente semaines ?
++12%|La Switch deux a atteint un million de ventes au Royaume-Uni !
++13%|Il lui a suffi de cinquante-deux semaines, moins d'un an !
++12%|La première Switch, elle, avait eu besoin de quatre-vingt-deux semaines.
++13%|Trente semaines de plus : presque sept mois d'écart !
++12%|Elle fait aussi jeu égal avec la Xbox One, qui avait mis le même temps.
++13%|Mais la Wii et la PS5 restent devant : trente-neuf semaines seulement !
++11%|Au classement britannique, elle se place sixième, à égalité.
++11%|Chiffres du site The Game Business, début juin deux mille vingt-six.
++14%|Abonne-toi à Pixel Facts pour le prochain fait !

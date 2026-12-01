@@ -1,539 +1,616 @@
 [
  {
   "debut": 0.0,
-  "fin": 5.04,
-  "texte": "Savais-tu que la Switch 2 a vendu un million de consoles au Royaume-Uni en 52 semaines seulement ?",
+  "fin": 3.5,
+  "texte": "savait-tu qu'une console a battu son aîné de 30 semaines ?",
   "mots": [
    {
-    "mot": "Savais",
+    "mot": "savait",
     "debut": 0.0,
-    "fin": 0.46
+    "fin": 0.44
    },
    {
     "mot": "-tu",
-    "debut": 0.46,
-    "fin": 0.54
+    "debut": 0.44,
+    "fin": 0.56
    },
    {
-    "mot": "que",
-    "debut": 0.54,
-    "fin": 0.66
+    "mot": "qu",
+    "debut": 0.56,
+    "fin": 0.68
    },
    {
-    "mot": "la",
-    "debut": 0.66,
-    "fin": 0.8
-   },
-   {
-    "mot": "Switch",
-    "debut": 0.8,
-    "fin": 0.94
-   },
-   {
-    "mot": "2",
-    "debut": 0.94,
-    "fin": 1.18
-   },
-   {
-    "mot": "a",
-    "debut": 1.18,
-    "fin": 1.32
-   },
-   {
-    "mot": "vendu",
-    "debut": 1.32,
-    "fin": 1.54
-   },
-   {
-    "mot": "un",
-    "debut": 1.54,
-    "fin": 1.64
-   },
-   {
-    "mot": "million",
-    "debut": 1.64,
-    "fin": 1.84
-   },
-   {
-    "mot": "de",
-    "debut": 1.84,
-    "fin": 1.98
-   },
-   {
-    "mot": "consoles",
-    "debut": 1.98,
-    "fin": 2.24
-   },
-   {
-    "mot": "au",
-    "debut": 2.24,
-    "fin": 2.44
-   },
-   {
-    "mot": "Royaume",
-    "debut": 2.44,
-    "fin": 2.64
-   },
-   {
-    "mot": "-Uni",
-    "debut": 2.64,
-    "fin": 2.82
-   },
-   {
-    "mot": "en",
-    "debut": 2.82,
-    "fin": 2.94
-   },
-   {
-    "mot": "52",
-    "debut": 2.94,
-    "fin": 3.34
-   },
-   {
-    "mot": "semaines",
-    "debut": 3.34,
-    "fin": 3.62
-   },
-   {
-    "mot": "seulement",
-    "debut": 3.62,
-    "fin": 3.86
-   },
-   {
-    "mot": "?",
-    "debut": 3.86,
-    "fin": 5.04
-   }
-  ]
- },
- {
-  "debut": 5.04,
-  "fin": 7.78,
-  "texte": "La Switch d'origine, elle, avait mis 82 semaines.",
-  "mots": [
-   {
-    "mot": "La",
-    "debut": 5.04,
-    "fin": 5.2
-   },
-   {
-    "mot": "Switch",
-    "debut": 5.2,
-    "fin": 5.42
-   },
-   {
-    "mot": "d",
-    "debut": 5.42,
-    "fin": 5.62
-   },
-   {
-    "mot": "'origine,",
-    "debut": 5.62,
-    "fin": 5.92
-   },
-   {
-    "mot": "elle,",
-    "debut": 6.2,
-    "fin": 6.42
-   },
-   {
-    "mot": "avait",
-    "debut": 6.7,
-    "fin": 6.86
-   },
-   {
-    "mot": "mis",
-    "debut": 6.86,
-    "fin": 7.0
-   },
-   {
-    "mot": "82",
-    "debut": 7.0,
-    "fin": 7.36
-   },
-   {
-    "mot": "semaines.",
-    "debut": 7.36,
-    "fin": 7.78
-   }
-  ]
- },
- {
-  "debut": 8.92,
-  "fin": 11.04,
-  "texte": "30 semaines de plus, c'est une vraie course.",
-  "mots": [
-   {
-    "mot": "30",
-    "debut": 8.92,
-    "fin": 9.22
-   },
-   {
-    "mot": "semaines",
-    "debut": 9.22,
-    "fin": 9.46
-   },
-   {
-    "mot": "de",
-    "debut": 9.46,
-    "fin": 9.62
-   },
-   {
-    "mot": "plus,",
-    "debut": 9.62,
-    "fin": 9.88
-   },
-   {
-    "mot": "c",
-    "debut": 10.24,
-    "fin": 10.4
-   },
-   {
-    "mot": "'est",
-    "debut": 10.4,
-    "fin": 10.42
-   },
-   {
-    "mot": "une",
-    "debut": 10.42,
-    "fin": 10.58
-   },
-   {
-    "mot": "vraie",
-    "debut": 10.58,
-    "fin": 10.76
-   },
-   {
-    "mot": "course.",
-    "debut": 10.76,
-    "fin": 11.04
-   }
-  ]
- },
- {
-  "debut": 12.18,
-  "fin": 13.72,
-  "texte": "Les plus rapides ?",
-  "mots": [
-   {
-    "mot": "Les",
-    "debut": 12.18,
-    "fin": 12.42
-   },
-   {
-    "mot": "plus",
-    "debut": 12.42,
-    "fin": 12.54
-   },
-   {
-    "mot": "rapides",
-    "debut": 12.54,
-    "fin": 12.92
-   },
-   {
-    "mot": "?",
-    "debut": 12.92,
-    "fin": 13.72
-   }
-  ]
- },
- {
-  "debut": 13.72,
-  "fin": 16.0,
-  "texte": "La Wii et la PS5, avec 39 semaines.",
-  "mots": [
-   {
-    "mot": "La",
-    "debut": 13.72,
-    "fin": 14.02
-   },
-   {
-    "mot": "Wii",
-    "debut": 14.02,
-    "fin": 14.16
-   },
-   {
-    "mot": "et",
-    "debut": 14.16,
-    "fin": 14.26
-   },
-   {
-    "mot": "la",
-    "debut": 14.26,
-    "fin": 14.34
-   },
-   {
-    "mot": "PS5,",
-    "debut": 14.34,
-    "fin": 14.88
-   },
-   {
-    "mot": "avec",
-    "debut": 15.14,
-    "fin": 15.3
-   },
-   {
-    "mot": "39",
-    "debut": 15.3,
-    "fin": 15.64
-   },
-   {
-    "mot": "semaines.",
-    "debut": 15.64,
-    "fin": 16.0
-   }
-  ]
- },
- {
-  "debut": 17.0,
-  "fin": 20.04,
-  "texte": "La Switch 2 est sixième, à égalité avec la Xbox One.",
-  "mots": [
-   {
-    "mot": "La",
-    "debut": 17.0,
-    "fin": 17.38
-   },
-   {
-    "mot": "Switch",
-    "debut": 17.38,
-    "fin": 17.58
-   },
-   {
-    "mot": "2",
-    "debut": 17.58,
-    "fin": 17.82
-   },
-   {
-    "mot": "est",
-    "debut": 17.82,
-    "fin": 17.94
-   },
-   {
-    "mot": "sixième,",
-    "debut": 17.94,
-    "fin": 18.34
-   },
-   {
-    "mot": "à",
-    "debut": 18.58,
-    "fin": 18.72
-   },
-   {
-    "mot": "égalité",
-    "debut": 18.72,
-    "fin": 19.04
-   },
-   {
-    "mot": "avec",
-    "debut": 19.04,
-    "fin": 19.26
-   },
-   {
-    "mot": "la",
-    "debut": 19.26,
-    "fin": 19.44
-   },
-   {
-    "mot": "Xbox",
-    "debut": 19.44,
-    "fin": 19.64
-   },
-   {
-    "mot": "One.",
-    "debut": 19.64,
-    "fin": 20.04
-   }
-  ]
- },
- {
-  "debut": 21.02,
-  "fin": 24.58,
-  "texte": "Et c'est la deuxième console de salon de Nintendo la plus rapide, derrière la Wii.",
-  "mots": [
-   {
-    "mot": "Et",
-    "debut": 21.02,
-    "fin": 21.32
-   },
-   {
-    "mot": "c",
-    "debut": 21.32,
-    "fin": 21.4
-   },
-   {
-    "mot": "'est",
-    "debut": 21.4,
-    "fin": 21.4
-   },
-   {
-    "mot": "la",
-    "debut": 21.4,
-    "fin": 21.5
-   },
-   {
-    "mot": "deuxième",
-    "debut": 21.5,
-    "fin": 21.7
+    "mot": "'une",
+    "debut": 0.68,
+    "fin": 0.74
    },
    {
     "mot": "console",
-    "debut": 21.7,
-    "fin": 22.08
+    "debut": 0.74,
+    "fin": 1.02
+   },
+   {
+    "mot": "a",
+    "debut": 1.02,
+    "fin": 1.16
+   },
+   {
+    "mot": "battu",
+    "debut": 1.16,
+    "fin": 1.38
+   },
+   {
+    "mot": "son",
+    "debut": 1.38,
+    "fin": 1.52
+   },
+   {
+    "mot": "aîné",
+    "debut": 1.52,
+    "fin": 1.7
    },
    {
     "mot": "de",
-    "debut": 22.08,
-    "fin": 22.28
+    "debut": 1.7,
+    "fin": 1.84
    },
    {
-    "mot": "salon",
-    "debut": 22.28,
-    "fin": 22.5
+    "mot": "30",
+    "debut": 1.84,
+    "fin": 2.06
    },
    {
-    "mot": "de",
-    "debut": 22.5,
-    "fin": 22.64
+    "mot": "semaines",
+    "debut": 2.06,
+    "fin": 2.36
    },
    {
-    "mot": "Nintendo",
-    "debut": 22.64,
-    "fin": 22.98
-   },
-   {
-    "mot": "la",
-    "debut": 22.98,
-    "fin": 23.2
-   },
-   {
-    "mot": "plus",
-    "debut": 23.2,
-    "fin": 23.34
-   },
-   {
-    "mot": "rapide,",
-    "debut": 23.34,
-    "fin": 23.76
-   },
-   {
-    "mot": "derrière",
-    "debut": 24.02,
-    "fin": 24.2
-   },
-   {
-    "mot": "la",
-    "debut": 24.2,
-    "fin": 24.44
-   },
-   {
-    "mot": "Wii.",
-    "debut": 24.44,
-    "fin": 24.58
+    "mot": "?",
+    "debut": 2.36,
+    "fin": 3.5
    }
   ]
  },
  {
-  "debut": 25.6,
-  "fin": 28.62,
-  "texte": "Chiffre du média The Game Business, début juin 2026.",
+  "debut": 3.5,
+  "fin": 5.8,
+  "texte": "La Switch 2 a atteint un million de ventes au Royaume-Uni.",
+  "mots": [
+   {
+    "mot": "La",
+    "debut": 3.5,
+    "fin": 3.72
+   },
+   {
+    "mot": "Switch",
+    "debut": 3.72,
+    "fin": 3.88
+   },
+   {
+    "mot": "2",
+    "debut": 3.88,
+    "fin": 4.16
+   },
+   {
+    "mot": "a",
+    "debut": 4.16,
+    "fin": 4.28
+   },
+   {
+    "mot": "atteint",
+    "debut": 4.28,
+    "fin": 4.5
+   },
+   {
+    "mot": "un",
+    "debut": 4.5,
+    "fin": 4.62
+   },
+   {
+    "mot": "million",
+    "debut": 4.62,
+    "fin": 4.84
+   },
+   {
+    "mot": "de",
+    "debut": 4.84,
+    "fin": 5.02
+   },
+   {
+    "mot": "ventes",
+    "debut": 5.02,
+    "fin": 5.24
+   },
+   {
+    "mot": "au",
+    "debut": 5.24,
+    "fin": 5.32
+   },
+   {
+    "mot": "Royaume",
+    "debut": 5.32,
+    "fin": 5.56
+   },
+   {
+    "mot": "-Uni.",
+    "debut": 5.56,
+    "fin": 5.8
+   }
+  ]
+ },
+ {
+  "debut": 6.78,
+  "fin": 9.26,
+  "texte": "Il lui a suffi de 52 semaines, moins d'un an.",
+  "mots": [
+   {
+    "mot": "Il",
+    "debut": 6.78,
+    "fin": 7.04
+   },
+   {
+    "mot": "lui",
+    "debut": 7.04,
+    "fin": 7.14
+   },
+   {
+    "mot": "a",
+    "debut": 7.14,
+    "fin": 7.26
+   },
+   {
+    "mot": "suffi",
+    "debut": 7.26,
+    "fin": 7.54
+   },
+   {
+    "mot": "de",
+    "debut": 7.54,
+    "fin": 7.66
+   },
+   {
+    "mot": "52",
+    "debut": 7.66,
+    "fin": 7.98
+   },
+   {
+    "mot": "semaines,",
+    "debut": 7.98,
+    "fin": 8.48
+   },
+   {
+    "mot": "moins",
+    "debut": 8.8,
+    "fin": 8.92
+   },
+   {
+    "mot": "d",
+    "debut": 8.92,
+    "fin": 9.06
+   },
+   {
+    "mot": "'un",
+    "debut": 9.06,
+    "fin": 9.1
+   },
+   {
+    "mot": "an.",
+    "debut": 9.1,
+    "fin": 9.26
+   }
+  ]
+ },
+ {
+  "debut": 10.3,
+  "fin": 14.48,
+  "texte": "La première Switch, elle, avait-tu besoin de 82 semaines ?",
+  "mots": [
+   {
+    "mot": "La",
+    "debut": 10.3,
+    "fin": 10.48
+   },
+   {
+    "mot": "première",
+    "debut": 10.48,
+    "fin": 10.7
+   },
+   {
+    "mot": "Switch,",
+    "debut": 10.7,
+    "fin": 11.08
+   },
+   {
+    "mot": "elle,",
+    "debut": 11.4,
+    "fin": 11.58
+   },
+   {
+    "mot": "avait",
+    "debut": 11.9,
+    "fin": 12.04
+   },
+   {
+    "mot": "-tu",
+    "debut": 12.04,
+    "fin": 12.18
+   },
+   {
+    "mot": "besoin",
+    "debut": 12.18,
+    "fin": 12.48
+   },
+   {
+    "mot": "de",
+    "debut": 12.48,
+    "fin": 12.62
+   },
+   {
+    "mot": "82",
+    "debut": 12.62,
+    "fin": 13.0
+   },
+   {
+    "mot": "semaines",
+    "debut": 13.0,
+    "fin": 13.38
+   },
+   {
+    "mot": "?",
+    "debut": 13.38,
+    "fin": 14.48
+   }
+  ]
+ },
+ {
+  "debut": 14.48,
+  "fin": 16.76,
+  "texte": "30 semaines de plus, presque 7 mois d'écart.",
+  "mots": [
+   {
+    "mot": "30",
+    "debut": 14.48,
+    "fin": 14.78
+   },
+   {
+    "mot": "semaines",
+    "debut": 14.78,
+    "fin": 15.04
+   },
+   {
+    "mot": "de",
+    "debut": 15.04,
+    "fin": 15.18
+   },
+   {
+    "mot": "plus,",
+    "debut": 15.18,
+    "fin": 15.42
+   },
+   {
+    "mot": "presque",
+    "debut": 15.8,
+    "fin": 15.96
+   },
+   {
+    "mot": "7",
+    "debut": 15.96,
+    "fin": 16.22
+   },
+   {
+    "mot": "mois",
+    "debut": 16.22,
+    "fin": 16.38
+   },
+   {
+    "mot": "d",
+    "debut": 16.38,
+    "fin": 16.5
+   },
+   {
+    "mot": "'écart.",
+    "debut": 16.5,
+    "fin": 16.76
+   }
+  ]
+ },
+ {
+  "debut": 17.78,
+  "fin": 21.04,
+  "texte": "Elle fait aussi jeu égal avec la Xbox One, qui avait mis le même temps.",
+  "mots": [
+   {
+    "mot": "Elle",
+    "debut": 17.78,
+    "fin": 18.08
+   },
+   {
+    "mot": "fait",
+    "debut": 18.08,
+    "fin": 18.22
+   },
+   {
+    "mot": "aussi",
+    "debut": 18.22,
+    "fin": 18.42
+   },
+   {
+    "mot": "jeu",
+    "debut": 18.42,
+    "fin": 18.62
+   },
+   {
+    "mot": "égal",
+    "debut": 18.62,
+    "fin": 18.86
+   },
+   {
+    "mot": "avec",
+    "debut": 18.86,
+    "fin": 19.08
+   },
+   {
+    "mot": "la",
+    "debut": 19.08,
+    "fin": 19.22
+   },
+   {
+    "mot": "Xbox",
+    "debut": 19.22,
+    "fin": 19.4
+   },
+   {
+    "mot": "One,",
+    "debut": 19.4,
+    "fin": 19.8
+   },
+   {
+    "mot": "qui",
+    "debut": 20.1,
+    "fin": 20.26
+   },
+   {
+    "mot": "avait",
+    "debut": 20.26,
+    "fin": 20.42
+   },
+   {
+    "mot": "mis",
+    "debut": 20.42,
+    "fin": 20.56
+   },
+   {
+    "mot": "le",
+    "debut": 20.56,
+    "fin": 20.68
+   },
+   {
+    "mot": "même",
+    "debut": 20.68,
+    "fin": 20.8
+   },
+   {
+    "mot": "temps.",
+    "debut": 20.8,
+    "fin": 21.04
+   }
+  ]
+ },
+ {
+  "debut": 22.12,
+  "fin": 24.86,
+  "texte": "Mais la Wii et la PS5 restent devant 39 semaines seulement.",
+  "mots": [
+   {
+    "mot": "Mais",
+    "debut": 22.12,
+    "fin": 22.3
+   },
+   {
+    "mot": "la",
+    "debut": 22.3,
+    "fin": 22.38
+   },
+   {
+    "mot": "Wii",
+    "debut": 22.38,
+    "fin": 22.52
+   },
+   {
+    "mot": "et",
+    "debut": 22.52,
+    "fin": 22.6
+   },
+   {
+    "mot": "la",
+    "debut": 22.6,
+    "fin": 22.68
+   },
+   {
+    "mot": "PS5",
+    "debut": 22.68,
+    "fin": 23.12
+   },
+   {
+    "mot": "restent",
+    "debut": 23.12,
+    "fin": 23.4
+   },
+   {
+    "mot": "devant",
+    "debut": 23.4,
+    "fin": 23.7
+   },
+   {
+    "mot": "39",
+    "debut": 23.7,
+    "fin": 24.22
+   },
+   {
+    "mot": "semaines",
+    "debut": 24.22,
+    "fin": 24.54
+   },
+   {
+    "mot": "seulement.",
+    "debut": 24.54,
+    "fin": 24.86
+   }
+  ]
+ },
+ {
+  "debut": 25.88,
+  "fin": 28.92,
+  "texte": "Au classement britannique, elle se place 6e à égalité.",
+  "mots": [
+   {
+    "mot": "Au",
+    "debut": 25.88,
+    "fin": 26.14
+   },
+   {
+    "mot": "classement",
+    "debut": 26.14,
+    "fin": 26.48
+   },
+   {
+    "mot": "britannique,",
+    "debut": 26.48,
+    "fin": 27.06
+   },
+   {
+    "mot": "elle",
+    "debut": 27.3,
+    "fin": 27.4
+   },
+   {
+    "mot": "se",
+    "debut": 27.4,
+    "fin": 27.56
+   },
+   {
+    "mot": "place",
+    "debut": 27.56,
+    "fin": 27.72
+   },
+   {
+    "mot": "6e",
+    "debut": 27.72,
+    "fin": 28.18
+   },
+   {
+    "mot": "à",
+    "debut": 28.18,
+    "fin": 28.48
+   },
+   {
+    "mot": "égalité.",
+    "debut": 28.48,
+    "fin": 28.92
+   }
+  ]
+ },
+ {
+  "debut": 30.04,
+  "fin": 33.02,
+  "texte": "Chiffre du site The Game Business, début juin 2026.",
   "mots": [
    {
     "mot": "Chiffre",
-    "debut": 25.6,
-    "fin": 26.04
+    "debut": 30.04,
+    "fin": 30.48
    },
    {
     "mot": "du",
-    "debut": 26.04,
-    "fin": 26.18
+    "debut": 30.48,
+    "fin": 30.6
    },
    {
-    "mot": "média",
-    "debut": 26.18,
-    "fin": 26.36
+    "mot": "site",
+    "debut": 30.6,
+    "fin": 30.76
    },
    {
     "mot": "The",
-    "debut": 26.36,
-    "fin": 26.54
+    "debut": 30.76,
+    "fin": 30.96
    },
    {
     "mot": "Game",
-    "debut": 26.54,
-    "fin": 26.7
+    "debut": 30.96,
+    "fin": 31.1
    },
    {
     "mot": "Business,",
-    "debut": 26.7,
-    "fin": 27.1
+    "debut": 31.1,
+    "fin": 31.44
    },
    {
     "mot": "début",
-    "debut": 27.5,
-    "fin": 27.7
+    "debut": 31.9,
+    "fin": 32.1
    },
    {
     "mot": "juin",
-    "debut": 27.7,
-    "fin": 27.98
+    "debut": 32.1,
+    "fin": 32.38
    },
    {
     "mot": "2026.",
-    "debut": 27.98,
-    "fin": 28.62
+    "debut": 32.38,
+    "fin": 33.02
    }
   ]
  },
  {
-  "debut": 29.76,
-  "fin": 31.84,
+  "debut": 34.1,
+  "fin": 36.22,
   "texte": "Abonne-toi à Pixel Facts pour le prochain fait.",
   "mots": [
    {
     "mot": "Abonne",
-    "debut": 29.76,
-    "fin": 30.18
+    "debut": 34.1,
+    "fin": 34.54
    },
    {
     "mot": "-toi",
-    "debut": 30.18,
-    "fin": 30.36
+    "debut": 34.54,
+    "fin": 34.72
    },
    {
     "mot": "à",
-    "debut": 30.36,
-    "fin": 30.48
+    "debut": 34.72,
+    "fin": 34.82
    },
    {
     "mot": "Pixel",
-    "debut": 30.48,
-    "fin": 30.68
+    "debut": 34.82,
+    "fin": 35.04
    },
    {
     "mot": "Facts",
-    "debut": 30.68,
-    "fin": 31.08
+    "debut": 35.04,
+    "fin": 35.44
    },
    {
     "mot": "pour",
-    "debut": 31.08,
-    "fin": 31.24
+    "debut": 35.44,
+    "fin": 35.62
    },
    {
     "mot": "le",
-    "debut": 31.24,
-    "fin": 31.34
+    "debut": 35.62,
+    "fin": 35.72
    },
    {
     "mot": "prochain",
-    "debut": 31.34,
-    "fin": 31.56
+    "debut": 35.72,
+    "fin": 35.94
    },
    {
     "mot": "fait.",
-    "debut": 31.56,
-    "fin": 31.84
+    "debut": 35.94,
+    "fin": 36.22
    }
   ]
  }
