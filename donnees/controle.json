@@ -1,7 +1,11 @@
 {
- "date": "2026-12-01T15:40:40.377262+00:00",
- "problemes": [],
+ "date": "2026-12-01T18:50:38.225222+00:00",
+ "problemes": [
+  "Buffer : plus aucune vidéo programmée sur instagram (valide des vidéos dans Discord)"
+ ],
  "reparations": [],
  "a_relancer": [],
- "signales": {}
+ "signales": {
+  "Buffer : plus aucune vidéo programmée sur instagram (valide des vidéos dans Discord)": 1796151038.2252162
+ }
 }
