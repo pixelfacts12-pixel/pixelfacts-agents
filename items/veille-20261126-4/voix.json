@@ -1,0 +1,453 @@
+[
+ {
+  "debut": 0.0,
+  "fin": 4.64,
+  "texte": "savait-tu qu'un jeu Roblox vieux d'un mois a déjà 118 millions de visites ? Il s'appelle",
+  "mots": [
+   {
+    "mot": "savait",
+    "debut": 0.0,
+    "fin": 0.44
+   },
+   {
+    "mot": "-tu",
+    "debut": 0.44,
+    "fin": 0.56
+   },
+   {
+    "mot": "qu",
+    "debut": 0.56,
+    "fin": 0.66
+   },
+   {
+    "mot": "'un",
+    "debut": 0.66,
+    "fin": 0.72
+   },
+   {
+    "mot": "jeu",
+    "debut": 0.72,
+    "fin": 0.84
+   },
+   {
+    "mot": "Roblox",
+    "debut": 0.84,
+    "fin": 1.18
+   },
+   {
+    "mot": "vieux",
+    "debut": 1.18,
+    "fin": 1.32
+   },
+   {
+    "mot": "d",
+    "debut": 1.32,
+    "fin": 1.42
+   },
+   {
+    "mot": "'un",
+    "debut": 1.42,
+    "fin": 1.48
+   },
+   {
+    "mot": "mois",
+    "debut": 1.48,
+    "fin": 1.64
+   },
+   {
+    "mot": "a",
+    "debut": 1.64,
+    "fin": 1.74
+   },
+   {
+    "mot": "déjà",
+    "debut": 1.74,
+    "fin": 1.94
+   },
+   {
+    "mot": "118",
+    "debut": 1.94,
+    "fin": 2.42
+   },
+   {
+    "mot": "millions",
+    "debut": 2.42,
+    "fin": 2.62
+   },
+   {
+    "mot": "de",
+    "debut": 2.62,
+    "fin": 2.74
+   },
+   {
+    "mot": "visites",
+    "debut": 2.74,
+    "fin": 3.12
+   },
+   {
+    "mot": "?",
+    "debut": 3.12,
+    "fin": 4.16
+   },
+   {
+    "mot": "Il",
+    "debut": 4.16,
+    "fin": 4.36
+   },
+   {
+    "mot": "s",
+    "debut": 4.36,
+    "fin": 4.5
+   },
+   {
+    "mot": "'appelle",
+    "debut": 4.5,
+    "fin": 4.64
+   }
+  ]
+ },
+ {
+  "debut": 4.64,
+  "fin": 7.22,
+  "texte": "hyper-réalistique ragdoll, un bac à sable de physique.",
+  "mots": [
+   {
+    "mot": "hyper",
+    "debut": 4.64,
+    "fin": 4.9
+   },
+   {
+    "mot": "-réalistique",
+    "debut": 4.9,
+    "fin": 5.46
+   },
+   {
+    "mot": "ragdoll,",
+    "debut": 5.46,
+    "fin": 5.8
+   },
+   {
+    "mot": "un",
+    "debut": 6.1,
+    "fin": 6.26
+   },
+   {
+    "mot": "bac",
+    "debut": 6.26,
+    "fin": 6.36
+   },
+   {
+    "mot": "à",
+    "debut": 6.36,
+    "fin": 6.54
+   },
+   {
+    "mot": "sable",
+    "debut": 6.54,
+    "fin": 6.76
+   },
+   {
+    "mot": "de",
+    "debut": 6.76,
+    "fin": 6.92
+   },
+   {
+    "mot": "physique.",
+    "debut": 6.92,
+    "fin": 7.22
+   }
+  ]
+ },
+ {
+  "debut": 8.22,
+  "fin": 10.18,
+  "texte": "Créé le 29 octobre 2026.",
+  "mots": [
+   {
+    "mot": "Créé",
+    "debut": 8.22,
+    "fin": 8.66
+   },
+   {
+    "mot": "le",
+    "debut": 8.66,
+    "fin": 8.78
+   },
+   {
+    "mot": "29",
+    "debut": 8.78,
+    "fin": 9.04
+   },
+   {
+    "mot": "octobre",
+    "debut": 9.04,
+    "fin": 9.54
+   },
+   {
+    "mot": "2026.",
+    "debut": 9.54,
+    "fin": 10.18
+   }
+  ]
+ },
+ {
+  "debut": 11.42,
+  "fin": 14.3,
+  "texte": "Le 30 novembre, quatre dindis mille joueurs étaient dedans en même temps.",
+  "mots": [
+   {
+    "mot": "Le",
+    "debut": 11.42,
+    "fin": 11.6
+   },
+   {
+    "mot": "30",
+    "debut": 11.6,
+    "fin": 11.82
+   },
+   {
+    "mot": "novembre,",
+    "debut": 11.82,
+    "fin": 12.28
+   },
+   {
+    "mot": "quatre",
+    "debut": 12.62,
+    "fin": 12.7
+   },
+   {
+    "mot": "dindis",
+    "debut": 12.7,
+    "fin": 13.04
+   },
+   {
+    "mot": "mille",
+    "debut": 13.04,
+    "fin": 13.2
+   },
+   {
+    "mot": "joueurs",
+    "debut": 13.2,
+    "fin": 13.42
+   },
+   {
+    "mot": "étaient",
+    "debut": 13.42,
+    "fin": 13.56
+   },
+   {
+    "mot": "dedans",
+    "debut": 13.56,
+    "fin": 13.84
+   },
+   {
+    "mot": "en",
+    "debut": 13.84,
+    "fin": 13.92
+   },
+   {
+    "mot": "même",
+    "debut": 13.92,
+    "fin": 14.08
+   },
+   {
+    "mot": "temps.",
+    "debut": 14.08,
+    "fin": 14.3
+   }
+  ]
+ },
+ {
+  "debut": 15.42,
+  "fin": 17.58,
+  "texte": "Plus de 360 mille joueurs l'ont mis en favoris.",
+  "mots": [
+   {
+    "mot": "Plus",
+    "debut": 15.42,
+    "fin": 15.54
+   },
+   {
+    "mot": "de",
+    "debut": 15.54,
+    "fin": 15.64
+   },
+   {
+    "mot": "360",
+    "debut": 15.64,
+    "fin": 15.96
+   },
+   {
+    "mot": "mille",
+    "debut": 15.96,
+    "fin": 16.56
+   },
+   {
+    "mot": "joueurs",
+    "debut": 16.56,
+    "fin": 16.78
+   },
+   {
+    "mot": "l",
+    "debut": 16.78,
+    "fin": 16.88
+   },
+   {
+    "mot": "'ont",
+    "debut": 16.88,
+    "fin": 16.9
+   },
+   {
+    "mot": "mis",
+    "debut": 16.9,
+    "fin": 17.02
+   },
+   {
+    "mot": "en",
+    "debut": 17.02,
+    "fin": 17.14
+   },
+   {
+    "mot": "favoris.",
+    "debut": 17.14,
+    "fin": 17.58
+   }
+  ]
+ },
+ {
+  "debut": 18.56,
+  "fin": 20.5,
+  "texte": "Et 92% d'avis positifs.",
+  "mots": [
+   {
+    "mot": "Et",
+    "debut": 18.56,
+    "fin": 18.76
+   },
+   {
+    "mot": "92",
+    "debut": 18.76,
+    "fin": 19.04
+   },
+   {
+    "mot": "%",
+    "debut": 19.04,
+    "fin": 19.54
+   },
+   {
+    "mot": "d",
+    "debut": 19.54,
+    "fin": 19.74
+   },
+   {
+    "mot": "'avis",
+    "debut": 19.74,
+    "fin": 19.88
+   },
+   {
+    "mot": "positifs.",
+    "debut": 19.88,
+    "fin": 20.5
+   }
+  ]
+ },
+ {
+  "debut": 21.52,
+  "fin": 23.74,
+  "texte": "Des chiffres relevés sur Roblox le 30 novembre.",
+  "mots": [
+   {
+    "mot": "Des",
+    "debut": 21.52,
+    "fin": 21.76
+   },
+   {
+    "mot": "chiffres",
+    "debut": 21.76,
+    "fin": 22.04
+   },
+   {
+    "mot": "relevés",
+    "debut": 22.04,
+    "fin": 22.4
+   },
+   {
+    "mot": "sur",
+    "debut": 22.4,
+    "fin": 22.52
+   },
+   {
+    "mot": "Roblox",
+    "debut": 22.52,
+    "fin": 22.94
+   },
+   {
+    "mot": "le",
+    "debut": 22.94,
+    "fin": 23.04
+   },
+   {
+    "mot": "30",
+    "debut": 23.04,
+    "fin": 23.26
+   },
+   {
+    "mot": "novembre.",
+    "debut": 23.26,
+    "fin": 23.74
+   }
+  ]
+ },
+ {
+  "debut": 24.8,
+  "fin": 26.8,
+  "texte": "Abonne-toi à Pixel Facts pour le prochain fait.",
+  "mots": [
+   {
+    "mot": "Abonne",
+    "debut": 24.8,
+    "fin": 25.12
+   },
+   {
+    "mot": "-toi",
+    "debut": 25.12,
+    "fin": 25.32
+   },
+   {
+    "mot": "à",
+    "debut": 25.32,
+    "fin": 25.44
+   },
+   {
+    "mot": "Pixel",
+    "debut": 25.44,
+    "fin": 25.64
+   },
+   {
+    "mot": "Facts",
+    "debut": 25.64,
+    "fin": 26.0
+   },
+   {
+    "mot": "pour",
+    "debut": 26.0,
+    "fin": 26.2
+   },
+   {
+    "mot": "le",
+    "debut": 26.2,
+    "fin": 26.3
+   },
+   {
+    "mot": "prochain",
+    "debut": 26.3,
+    "fin": 26.54
+   },
+   {
+    "mot": "fait.",
+    "debut": 26.54,
+    "fin": 26.8
+   }
+  ]
+ }
+]

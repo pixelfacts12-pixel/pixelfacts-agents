@@ -442,11 +442,12 @@
    "id": "veille-20261126-4",
    "url": "https://www.roblox.com/games/101277003916102",
    "note": "Angle chiffres et courbe uniquement, aucune image du jeu, ton neutre, public jeunes joueurs.",
-   "status": "a_faire",
+   "status": "pret",
    "recu": 1795690831.7500575,
    "essais": 0,
    "reprises": 0,
-   "remarques": []
+   "remarques": [],
+   "video_url": "https://pixelfacts12-pixel.github.io/pixelfacts-media/videos/20261201-003046-veille-20261126-4.mp4"
   },
   {
    "id": "veille-20261128-1",
@@ -615,7 +616,7 @@
   "roblox_tendances": 1796053834.2477179,
   "roblox_stats": 1796058079.3642385,
   "chef": 1796075436.397557,
-  "controleur": 1796083609.132348
+  "controleur": 1796084556.6781402
  },
  "roblox_derniere": 1795213300.7825432
 }
