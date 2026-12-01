@@ -1,0 +1,13 @@
+{"status": "veille",
+ "telegram": "🔎 Veille du jour : 1 idée vidéo (Garry's Mod a 22 ans le 24/12) et 2 jeux Roblox simples qui montent (Crash Engine, Shoot Arrows For Animals) ; aucun Short YouTube récent vérifiable aujourd'hui, donc pas de 2e à 4e vidéo.",
+ "propositions": [
+  {"type": "video", "titre": "Garry's Mod : un mod à 10 $ devenu géant", "url": "https://en.wikipedia.org/wiki/Garry%27s_Mod",
+   "pourquoi": "Première version le 24/12/2004 (mod de Half-Life 2 par Garry Newman, jeu vendu le 29/11/2006) : 25,56 M d'exemplaires en nov. 2024 (Wikipédia), 22 ans le 24/12/2026. Format chiffres + nostalgie qui marche sur nos sujets précédents ; ce n'est pas un Short vérifié, mais un fait sourcé.",
+   "note": "Frise 2004 → 2026 et compteurs de ventes (312 541 en 2008 → 25,5 M en 2024), ton nostalgique, aucune image ni logo du jeu, sortie visée avant le 24/12."},
+  {"type": "roblox", "titre": "Simulateur de crash de voitures à déformation", "url": "https://www.roblox.com/games/81268852194868",
+   "pourquoi": "Crash Engine : créé le 17/11/2026, 18,1 M de visites, 24 333 joueurs en direct, 85 % de votes positifs (API Roblox, 01/12/2026). Physique de voitures qui se déforment, très visuel pour des vidéos.",
+   "note": "Concept simple : voiture, rampes et obstacles, dégâts visibles, sans sang, boucle courte avec rembobinage ; ne copier ni nom ni assets."},
+  {"type": "roblox", "titre": "Simulateur de tir à l'arc pour attirer des animaux", "url": "https://www.roblox.com/games/128749725449995",
+   "pourquoi": "Shoot Arrows For Animals! : créé le 05/11/2026, 25,8 M de visites, 13 356 joueurs en direct, 99 % de votes positifs (≈99 000 pour, 1 400 contre, API Roblox, 01/12/2026). Variante du filon « lancer pour attirer des animaux » déjà porteur.",
+   "note": "Boucle : tirer le plus loin, attirer des animaux qui rapportent, arcs à débloquer ; ton familial, thème et assets originaux."}
+ ]}

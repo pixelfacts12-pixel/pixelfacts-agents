@@ -572,7 +572,7 @@
  ],
  "ev_lus": 118,
  "veille": {
-  "derniere": 1796005369.51152,
+  "derniere": 1796086731.6463315,
   "essais": 0
  },
  "propositions": {
@@ -610,6 +610,21 @@
    "type": "roblox",
    "url": "https://www.roblox.com/games/106267220422944",
    "note": "Tycoon familial : acheter des PC, accueillir des clients, agrandir, avec thème et noms originaux, sans copier les assets."
+  },
+  "veille-20261201-1": {
+   "type": "video",
+   "url": "https://en.wikipedia.org/wiki/Garry%27s_Mod",
+   "note": "Frise 2004 → 2026 et compteurs de ventes (312 541 en 2008 → 25,5 M en 2024), ton nostalgique, aucune image ni logo du jeu, sortie visée avant le 24/12."
+  },
+  "veille-20261201-2": {
+   "type": "roblox",
+   "url": "https://www.roblox.com/games/81268852194868",
+   "note": "Concept simple : voiture, rampes et obstacles, dégâts visibles, sans sang, boucle courte avec rembobinage ; ne copier ni nom ni assets."
+  },
+  "veille-20261201-3": {
+   "type": "roblox",
+   "url": "https://www.roblox.com/games/128749725449995",
+   "note": "Boucle : tirer le plus loin, attirer des animaux qui rapportent, arcs à débloquer ; ton familial, thème et assets originaux."
   }
  },
  "agents": {
