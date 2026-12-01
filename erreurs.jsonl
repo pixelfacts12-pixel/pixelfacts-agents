@@ -1,3 +1,4 @@
 {"etape": "recevoir", "erreur": "URLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2427)'))", "ts": 1795034921.0422344}
 {"etape": "reactions", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1795561944.5107508}
 {"etape": "reactions", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1796077465.074777}
+{"etape": "reactions", "erreur": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)'))", "ts": 1796141224.130665}
