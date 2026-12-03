@@ -16,3 +16,4 @@
 {"etape": "reactions", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1796308849.6532238}
 {"etape": "reactions", "erreur": "TimeoutError('The read operation timed out')", "ts": 1796315258.521416}
 {"etape": "recevoir", "erreur": "TimeoutError('The read operation timed out')", "ts": 1796317895.8042917}
+{"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796333515.5656967}
