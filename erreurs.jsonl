@@ -12,3 +12,4 @@
 {"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796288719.8499925}
 {"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796296792.9435678}
 {"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796300847.8865783}
+{"etape": "reactions", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1796308107.7127275}
