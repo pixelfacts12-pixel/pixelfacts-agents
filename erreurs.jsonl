@@ -10,3 +10,4 @@
 {"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796271840.3732011}
 {"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796287680.0952337}
 {"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796288719.8499925}
+{"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796296792.9435678}
