@@ -573,7 +573,7 @@
  "ev_lus": 118,
  "veille": {
   "derniere": 1797136457.5513961,
-  "essais": 1
+  "essais": 2
  },
  "propositions": {
   "veille-20261124-4": {
@@ -629,9 +629,9 @@
  },
  "agents": {
   "roblox_tendances": 1797210634.2128325,
-  "roblox_stats": 1797144302.8016727,
+  "roblox_stats": 1797216665.8652186,
   "chef": 1797202214.3970568,
-  "controleur": 1797205441.78144
+  "controleur": 1797216667.032062
  },
  "roblox_derniere": 1795213300.7825432
 }
