@@ -1,29 +1,29 @@
-# Jeux Roblox récents qui montent (2026-12-14)
+# Jeux Roblox récents qui montent (2026-12-15)
 
 | Jeu | Joueurs | Âge (j) | Note | Genre | Lien |
 |---|---|---|---|---|---|
-| Anime Pixel Legends | 800108 | 39 | 93% | RPG | https://www.roblox.com/games/127888232241302 |
-| Snipe For Animals | 158920 | 30 | 96% | Simulation | https://www.roblox.com/games/134649509355224 |
-| Hyper Realistic Ragdoll | 83718 | 46 | 92% | Simulation | https://www.roblox.com/games/101277003916102 |
-| Road to Area 51 | 81165 | 29 | 94% | Adventure | https://www.roblox.com/games/115862955981341 |
-| Throw An Egg Into Space | 51851 | 34 | 95% | Simulation | https://www.roblox.com/games/128516664027669 |
-| [UPD] Build an AI | 51805 | 30 | 88% | Simulation | https://www.roblox.com/games/125668991074299 |
-|  Chop a Tree and Grow an Egg [🎄] | 49860 | 40 | 98% | Simulation | https://www.roblox.com/games/86473586185495 |
-| Ragdoll Soccer | 42612 | 62 | 79% | Sports & Racing | https://www.roblox.com/games/106931373443671 |
-| [🎄]Half Punch | 36077 | 49 | 92% | Action | https://www.roblox.com/games/73547227876007 |
-| Patrol Sim | 34696 | 78 | 94% | Simulation | https://www.roblox.com/games/99890824883215 |
-| [ASYLUM] untitled monkey game | 32719 | 27 | 84% | Survival | https://www.roblox.com/games/78203199643918 |
-| Clean a Pool!💦 | 27913 | 41 | 84% | Simulation | https://www.roblox.com/games/105806886567421 |
-| [🎄 CHRISTMAS] Raise a Baby 🍼 Family RP | 26599 | 43 | 83% | Roleplay & Avatar Sim | https://www.roblox.com/games/107890611652175 |
-| Throw Food For Animals | 24643 | 87 | 94% | Simulation | https://www.roblox.com/games/120219252362013 |
-| Grow Wings! | 22239 | 37 | 96% | Simulation | https://www.roblox.com/games/135213262003668 |
-| [❄️LABS] Criminal Simulator 💰 | 22177 | 67 | 94% | Simulation | https://www.roblox.com/games/83048653078891 |
-| Horror One Block [GUNS] | 21869 | 14 | 86% | Survival | https://www.roblox.com/games/83267598392288 |
-|  Ragdoll Prison | 21305 | 12 | 58% | Simulation | https://www.roblox.com/games/92528719214375 |
-| 13 Days to Escape [ALPHA] | 20800 | 66 | 84% | Survival | https://www.roblox.com/games/134117451433332 |
-| DONT SLIP | 20615 | 30 | 90% | Survival | https://www.roblox.com/games/128907779901494 |
-| Don't Miss The Rocket!🚀 | 20093 | 84 | 98% | Simulation | https://www.roblox.com/games/85298057456396 |
-| [UPD] Voxel Wars | 19250 | 47 | 82% | Shooter | https://www.roblox.com/games/78884249003161 |
-| Cross Country 🚗 [Road Trip] | 19084 | 24 | 83% | Adventure | https://www.roblox.com/games/89144409092527 |
-| Turbo Soccer ⚽ [Season 1] | 18998 | 86 | 93% | Sports & Racing | https://www.roblox.com/games/101880234193261 |
-| DON'T TRUST YOUR FRIENDS [SKINWALKER] | 18336 | 45 | 86% | Survival | https://www.roblox.com/games/123104944483519 |
+| Anime Pixel Legends | 1108966 | 40 | 93% | RPG | https://www.roblox.com/games/127888232241302 |
+| Snipe For Animals | 211988 | 31 | 96% | Simulation | https://www.roblox.com/games/134649509355224 |
+| Hyper Realistic Ragdoll | 99253 | 47 | 92% | Simulation | https://www.roblox.com/games/101277003916102 |
+| Road to Area 51 | 97021 | 30 | 94% | Adventure | https://www.roblox.com/games/115862955981341 |
+| Throw An Egg Into Space | 74051 | 35 | 96% | Simulation | https://www.roblox.com/games/128516664027669 |
+| Build an AI | 71539 | 31 | 88% | Simulation | https://www.roblox.com/games/125668991074299 |
+|  Chop a Tree and Grow an Egg [🎄] | 64722 | 41 | 98% | Simulation | https://www.roblox.com/games/86473586185495 |
+| Ragdoll Soccer | 51174 | 63 | 79% | Sports & Racing | https://www.roblox.com/games/106931373443671 |
+| [🎄]Half Punch | 42276 | 50 | 92% | Action | https://www.roblox.com/games/73547227876007 |
+| untitled monkey game | 42024 | 28 | 84% | Survival | https://www.roblox.com/games/78203199643918 |
+| Patrol Sim | 38365 | 79 | 94% | Simulation | https://www.roblox.com/games/99890824883215 |
+| คนใต้เนทีฟ - Native Southerner  | 37211 | 37 | 96% | Simulation | https://www.roblox.com/games/129481103505596 |
+| Throw Food For Animals | 33059 | 88 | 94% | Simulation | https://www.roblox.com/games/120219252362013 |
+| Voxel Wars | 32845 | 48 | 82% | Shooter | https://www.roblox.com/games/78884249003161 |
+| Clean a Pool!💦 | 31797 | 42 | 84% | Simulation | https://www.roblox.com/games/105806886567421 |
+| Grow Wings! | 29123 | 38 | 96% | Simulation | https://www.roblox.com/games/135213262003668 |
+| DONT SLIP | 28662 | 31 | 89% | Survival | https://www.roblox.com/games/128907779901494 |
+| Horror One Block [GUNS] | 27483 | 15 | 86% | Survival | https://www.roblox.com/games/83267598392288 |
+| Real Plane Damage [CRASH PHYSICS] | 26354 | 24 | 90% | Simulation | https://www.roblox.com/games/91523653293303 |
+| Ragdoll Prison | 25348 | 13 | 58% | Simulation | https://www.roblox.com/games/92528719214375 |
+| [🚂] Hideout | 23471 | 41 | 88% | Adventure | https://www.roblox.com/games/126585979330205 |
+| [❄️LABS] Criminal Simulator 💰 | 23396 | 68 | 94% | Simulation | https://www.roblox.com/games/83048653078891 |
+| [W4🌍] +1 Cat Evolution | 22880 | 54 | 95% | Simulation | https://www.roblox.com/games/83855269216949 |
+| Cross Country 🚗 [Road Trip] | 22525 | 25 | 83% | Adventure | https://www.roblox.com/games/89144409092527 |
+|  [🔨] Block Building Sandbox [PLOTS] | 21902 | 32 | 69% | Simulation | https://www.roblox.com/games/80185241599008 |
