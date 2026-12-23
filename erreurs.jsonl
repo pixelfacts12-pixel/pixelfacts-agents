@@ -22,3 +22,4 @@
 {"etape": "recevoir", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1797988940.8557296}
 {"etape": "reactions", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1797988946.2648904}
 {"etape": "reactions", "erreur": "<HTTPError 502: 'Bad Gateway'>", "ts": 1798006469.4640799}
+{"etape": "reactions", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1798037561.5051627}
