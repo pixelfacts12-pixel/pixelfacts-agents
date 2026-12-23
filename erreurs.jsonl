@@ -19,3 +19,5 @@
 {"etape": "reactions", "erreur": "URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))", "ts": 1796333515.5656967}
 {"etape": "reactions", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1796872124.4681506}
 {"etape": "reactions", "erreur": "<HTTPError 502: 'Bad Gateway'>", "ts": 1797935556.5344186}
+{"etape": "recevoir", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1797988940.8557296}
+{"etape": "reactions", "erreur": "<HTTPError 503: 'Service Unavailable'>", "ts": 1797988946.2648904}
