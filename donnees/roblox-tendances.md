@@ -1,29 +1,29 @@
-# Jeux Roblox récents qui montent (2026-12-22)
+# Jeux Roblox récents qui montent (2026-12-23)
 
 | Jeu | Joueurs | Âge (j) | Note | Genre | Lien |
 |---|---|---|---|---|---|
-| Anime Pixel Legends | 978144 | 47 | 93% | RPG | https://www.roblox.com/games/127888232241302 |
-|  Chop a Tree and Grow an Egg [🎄] | 169341 | 48 | 98% | Simulation | https://www.roblox.com/games/86473586185495 |
-| Snipe For Animals | 162759 | 38 | 96% | Simulation | https://www.roblox.com/games/134649509355224 |
-| Throw An Egg Into Space | 80566 | 42 | 96% | Simulation | https://www.roblox.com/games/128516664027669 |
-| 🎁Road to Area 51 | 73001 | 37 | 94% | Adventure | https://www.roblox.com/games/115862955981341 |
-| Hyper Realistic Ragdoll | 69546 | 54 | 92% | Simulation | https://www.roblox.com/games/101277003916102 |
-| คนใต้เนทีฟ - Native Southerner  | 54832 | 44 | 96% | Simulation | https://www.roblox.com/games/129481103505596 |
-| Thrift Off! | 51183 | 23 | 94% | Roleplay & Avatar Sim | https://www.roblox.com/games/111608858745844 |
-| Build an AI | 49512 | 38 | 89% | Simulation | https://www.roblox.com/games/125668991074299 |
-| [RELEASE] Reverse Tower Defense | 33565 | 21 | 92% | Strategy | https://www.roblox.com/games/97517793711454 |
-| Ragdoll Prison (MULTIPLAYER) | 33146 | 20 | 62% | Simulation | https://www.roblox.com/games/92528719214375 |
-| Voxel Wars | 29984 | 55 | 83% | Shooter | https://www.roblox.com/games/78884249003161 |
-| Siren: INVASION | 29681 | 18 | 84% | Action | https://www.roblox.com/games/100439867534934 |
-| [👽] The Last Train [Anomaly] | 29111 | 29 | 75% | Survival | https://www.roblox.com/games/135410206508285 |
-| untitled monkey game | 28508 | 35 | 85% | Survival | https://www.roblox.com/games/78203199643918 |
-| DON'T TRUST YOUR FRIENDS [SKINWALKER] | 27166 | 53 | 86% | Survival | https://www.roblox.com/games/123104944483519 |
-| THE BLEAK | 26454 | 16 | 92% | Survival | https://www.roblox.com/games/127962920034579 |
-| [WEAPONS] Half Punch | 25586 | 57 | 92% | Action | https://www.roblox.com/games/73547227876007 |
-| Mouse Hide & Seek | 24581 | 21 | 83% | Party & Casual | https://www.roblox.com/games/94916318916766 |
-| [❄️] Ragdoll Soccer | 23615 | 70 | 79% | Sports & Racing | https://www.roblox.com/games/106931373443671 |
-| Patrol Sim | 23191 | 86 | 94% | Simulation | https://www.roblox.com/games/99890824883215 |
-| Real Plane Damage [CRASH PHYSICS] | 23129 | 31 | 90% | Simulation | https://www.roblox.com/games/91523653293303 |
-| [REPORT CARDS] Be a teacher! | 22905 | 16 | 84% | Simulation | https://www.roblox.com/games/132831063119847 |
-| [🎄ENDLESS] Hideout | 22534 | 48 | 88% | Adventure | https://www.roblox.com/games/126585979330205 |
-| Crash Down a Hill ⛰️ | 21195 | 27 | 76% | Simulation | https://www.roblox.com/games/117141287453995 |
+| Anime Pixel Legends | 1130233 | 48 | 93% | RPG | https://www.roblox.com/games/127888232241302 |
+|  Chop a Tree and Grow an Egg [🎄] | 164674 | 49 | 98% | Simulation | https://www.roblox.com/games/86473586185495 |
+| Snipe For Animals | 158356 | 39 | 95% | Simulation | https://www.roblox.com/games/134649509355224 |
+| 🎁Road to Area 51 | 87477 | 38 | 94% | Adventure | https://www.roblox.com/games/115862955981341 |
+| Throw An Egg Into Space | 75999 | 43 | 96% | Simulation | https://www.roblox.com/games/128516664027669 |
+| Hyper Realistic Ragdoll | 65445 | 55 | 92% | Simulation | https://www.roblox.com/games/101277003916102 |
+| Thrift Off! | 60003 | 24 | 94% | Roleplay & Avatar Sim | https://www.roblox.com/games/111608858745844 |
+| คนใต้เนทีฟ - Native Southerner  | 47306 | 45 | 96% | Simulation | https://www.roblox.com/games/129481103505596 |
+| [NOW] Reverse Tower Defense | 41770 | 22 | 92% | Strategy | https://www.roblox.com/games/97517793711454 |
+| DON'T TRUST YOUR FRIENDS [SKINWALKER] | 37183 | 54 | 86% | Survival | https://www.roblox.com/games/123104944483519 |
+| Build an AI | 37119 | 39 | 89% | Simulation | https://www.roblox.com/games/125668991074299 |
+| THE BLEAK | 34167 | 17 | 92% | Survival | https://www.roblox.com/games/127962920034579 |
+| Voxel Wars | 31928 | 56 | 83% | Shooter | https://www.roblox.com/games/78884249003161 |
+| Ragdoll Prison (MULTIPLAYER) | 27955 | 21 | 63% | Simulation | https://www.roblox.com/games/92528719214375 |
+| [🎄ENDLESS] Hideout | 27610 | 49 | 88% | Adventure | https://www.roblox.com/games/126585979330205 |
+| 💰 Sneaky Thief | 26554 | 48 | 95% | Simulation | https://www.roblox.com/games/109520242064017 |
+| CALAMITY [EARLY ACCESS]  | 26265 | 65 | 90% | RPG | https://www.roblox.com/games/113191753203169 |
+| [👽] The Last Train [Anomaly] | 26035 | 30 | 76% | Survival | https://www.roblox.com/games/135410206508285 |
+| [WEAPONS] Half Punch | 25781 | 58 | 92% | Action | https://www.roblox.com/games/73547227876007 |
+| Shinobi Origins [UPDATE 1]  | 25626 | 56 | 96% | RPG | https://www.roblox.com/games/134359460940511 |
+| untitled monkey game | 24361 | 36 | 86% | Survival | https://www.roblox.com/games/78203199643918 |
+| [❄️] Ragdoll Soccer | 23940 | 71 | 79% | Sports & Racing | https://www.roblox.com/games/106931373443671 |
+| Crash Down a Hill ⛰️ | 23790 | 28 | 76% | Simulation | https://www.roblox.com/games/117141287453995 |
+| GOOF [HORROR] | 23047 | 25 | 90% | Survival | https://www.roblox.com/games/115294138309655 |
+| Patrol Sim | 21310 | 87 | 94% | Simulation | https://www.roblox.com/games/99890824883215 |
