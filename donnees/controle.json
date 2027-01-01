@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01T11:20:49.279363+00:00",
+ "date": "2027-01-01T14:30:34.563237+00:00",
  "problemes": [
   "Buffer : plus aucune vidéo programmée sur youtube (valide des vidéos dans Discord)",
   "Buffer : plus aucune vidéo programmée sur instagram (valide des vidéos dans Discord)"
@@ -8,6 +8,6 @@
  "a_relancer": [],
  "signales": {
   "Buffer : plus aucune vidéo programmée sur instagram (valide des vidéos dans Discord)": 1798735577.663742,
-  "Buffer : plus aucune vidéo programmée sur youtube (valide des vidéos dans Discord)": 1798724431.9616992
+  "Buffer : plus aucune vidéo programmée sur youtube (valide des vidéos dans Discord)": 1798813834.563231
  }
 }
